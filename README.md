@@ -85,7 +85,7 @@ This repository is currently used to:
 ## Authorship and contributions
 
 Re-SearchTerms was originally conceived and developed by **Anna Yi Leung** as part
-of a doctoral research project on conceptual clarity and terminology in research
+of her doctoral dissertation on conceptual clarity and terminology in research
 practice.
 
 During the course of the doctoral project, the tool was refined and extended
@@ -93,11 +93,11 @@ through collaboration with additional contributors, who supported the
 development of specific functionalities and improvements.
 
 **Project leaders**
-Anna Yi Leung (Project Leader)
-Daniel Kristanto (Co-Project Leader)
+- Anna Yi Leung (Project Leader)
+- Daniel Kristanto (Co-Project Leader)
 
 **Developed and maintained by**  
-Anna Yi Leung
+- Anna Yi Leung
 
 **Core contributor(s)**  
 - Daniel Kristanto – refinement of app functionality and analytical features
