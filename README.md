@@ -51,7 +51,7 @@ The FORRT Edition of Re-SearchTerms is organised across the following repositori
   including text cleaning and feature extraction.
 
 - **Shiny app**  
-  https://github.com/msleungyi/re-searchterms-app  
+  https://github.com/msleungyi/re-searchterms-forrt 
   An interactive Shiny application for exploring definitions, co-occurrence
   networks, similarity structures, and linguistic properties.
 
