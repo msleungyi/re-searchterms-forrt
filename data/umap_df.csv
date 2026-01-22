@@ -1,0 +1,258 @@
+term...1,UMAP1,UMAP2,term...4,cluster_name
+AMNESIA,-0.6942070953086148,-1.1011186865536906,AMNESIA,Cluster 1
+ARRIVE Guidelines,-0.5769234763802604,-1.1108953634196312,ARRIVE Guidelines,Cluster 1
+Abstract Bias,0.03406428130633721,1.9431040158276223,Abstract Bias,Cluster 3
+Academic Impact,1.7861060752781928,2.1973774904527446,Academic Impact,Cluster 3
+Accessibility,0.1585297744998515,-0.3995060962272967,Accessibility,Cluster 1
+Ad hominem bias,-0.9077502642453323,-0.30518754389430236,Ad hominem bias,Cluster 1
+Adversarial (collaborative) commentary,1.2680870584534931,0.07649072478607644,Adversarial (collaborative) commentary,Cluster 2
+Adversarial collaboration,-0.16106547388250636,1.3606044105672022,Adversarial collaboration,Cluster 2
+Affiliation bias,-0.532423386607408,2.2029555090131168,Affiliation bias,Cluster 2
+Aleatoric uncertainty,-1.319987784042004,1.0024578816661862,Aleatoric uncertainty,Cluster 3
+Altmetrics,1.6790560527489458,2.286917785329123,Altmetrics,Cluster 3
+Analytic Flexibility,0.07105577973233412,1.767937272363862,Analytic Flexibility,Cluster 3
+Anonymity,0.7420535907770169,-0.8914678527447071,Anonymity,Cluster 1
+Article Processing Charge (APC),1.4654612756249241,-0.5203432205568304,Article Processing Charge (APC),Cluster 4
+Authorship,0.30929277153844303,-1.0275770381376395,Authorship,Cluster 1
+Auxiliary Hypothesis,-0.7692865196047212,1.1006842035603843,Auxiliary Hypothesis,Cluster 3
+BIDS data structure,-0.9761576513785641,-0.8773159408519986,BIDS data structure,Cluster 1
+BIZARRE,-0.5778277787856592,-1.3429715127235629,BIZARRE,Cluster 1
+Badges (Open Science),0.807638252123553,0.23972394290019583,Badges (Open Science),Cluster 1
+Bayes Factor,-1.861729252986482,0.6939338268073578,Bayes Factor,Cluster 3
+Bayesian Inference,-2.062956338166263,-0.21186458599995595,Bayesian Inference,Cluster 3
+Bayesian Parameter Estimation,-2.206224302854202,-0.3973505680398377,Bayesian Parameter Estimation,Cluster 3
+Bottom-up approach (to Open Scholarship),0.923446467341722,0.8211171015603667,Bottom-up approach (to Open Scholarship),Cluster 2
+Bracketing Interviews,-0.6278827787581029,0.0023252312081545323,Bracketing Interviews,Cluster 2
+Bropenscience,0.1643869654552672,-0.2920582829267828,Bropenscience,Cluster 2
+CARKing,-1.1515026629354699,-0.7238091143010912,CARKing,Cluster 1
+CKAN,1.5581439864655184,-1.5379840335644361,CKAN,Cluster 4
+COAR Community Framework for Good Practices in Repositories,1.479790386679099,1.3175588669275786,COAR Community Framework for Good Practices in Repositories,Cluster 4
+CRediT,0.16739180746348215,-1.114805226064447,CRediT,Cluster 1
+Center for Open Science (COS),-0.6930831445114816,-0.8296473333409569,Center for Open Science (COS),Cluster 1
+Citation Diversity Statement,-0.11396913034748923,-0.6270865596764947,Citation Diversity Statement,Cluster 1
+Citation bias,-1.111533614578259,-0.3609614270270818,Citation bias,Cluster 1
+Citizen Science,0.7196413850704628,1.1913156717488373,Citizen Science,Cluster 2
+Co-production,1.1459387884223258,1.2084686485612128,Co-production,Cluster 2
+Code review,2.223688274339292,-1.1930159475262838,Code review,Cluster 4
+Codebook,0.8461308650485568,-1.6561860028496118,Codebook,Cluster 1
+Collaborative Replication and Education Project (CREP),-0.5481929707030115,1.1728879514702681,Collaborative Replication and Education Project (CREP),Cluster 2
+Committee on Best Practices in Data Analysis and Sharing (COBIDAS),0.3968043299079618,-1.5992850813658304,Committee on Best Practices in Data Analysis and Sharing (COBIDAS),Cluster 4
+Communality,0.8502055945556481,-0.3374864937185589,Communality,Cluster 1
+Community Projects,1.3304495433746952,0.4050510736443591,Community Projects,Cluster 2
+Compendium,0.8001034821102744,-1.4486747851368065,Compendium,Cluster 1
+Computational reproducibility,-0.9492371844952414,-1.3842113835169025,Computational reproducibility,Cluster 1
+Conceptual replication,-0.2593110807755643,1.3007299648083004,Conceptual replication,Cluster 1
+Confirmation bias,-1.4544490038643216,0.2152529227203943,Confirmation bias,Cluster 3
+Confirmatory analyses,-0.3256780944418294,-0.05700782974362384,Confirmatory analyses,Cluster 1
+Conflict of interest,1.0297051122740273,-0.5269162681273505,Conflict of interest,Cluster 1
+Consortium authorship,1.3691661769552486,-0.08225560631623541,Consortium authorship,Cluster 4
+Constraints on Generality (COG),-0.9695544420588238,0.08894190871124619,Constraints on Generality (COG),Cluster 1
+Construct validity,-1.7886719575281376,0.9280161488259293,Construct validity,Cluster 3
+Content validity,-1.8985456057535863,0.7442989245404315,Content validity,Cluster 1
+Contribution,-0.006273154168485284,-0.896169547483394,Contribution,Cluster 1
+Corrigendum,-1.7026495548771603,0.37089798642836713,Corrigendum,Cluster 3
+Creative Commons (CC) license,1.8867071724024864,-1.181310848413571,Creative Commons (CC) license,Cluster 4
+Creative destruction approach to replication,-0.7395970881076783,1.3309161483879732,Creative destruction approach to replication,Cluster 2
+Credibility revolution,-0.6759388549947634,1.282604386179987,Credibility revolution,Cluster 3
+Criterion validity,-1.8897067239185814,0.8613110973321315,Criterion validity,Cluster 3
+Crowdsourced Research,1.1512287111224166,-0.007624149967449423,Crowdsourced Research,Cluster 2
+Cultural taxation,0.22391462973667675,-0.6386858528155486,Cultural taxation,Cluster 1
+Cumulative science,-0.9302413149213526,-1.210414497063044,Cumulative science,Cluster 1
+DOI (digital object identifier),1.2356469382470818,-1.310647178475801,DOI (digital object identifier),Cluster 4
+DORA,1.7161772768549994,2.046128071536737,DORA,Cluster 2
+Data Access and Research Transparency (DA-RT),1.9018478313372666,0.3362157468701783,Data Access and Research Transparency (DA-RT),Cluster 2
+Data management plan (DMP),1.2453878638277605,-1.766833347962007,Data management plan (DMP),Cluster 4
+Data sharing,1.1616398007378432,-0.14322436092198143,Data sharing,Cluster 1
+Data visualisation,1.3442305049935568,-2.0432540935042187,Data visualisation,Cluster 3
+Decolonisation,0.39628232801722607,-0.19120780909948465,Decolonisation,Cluster 2
+Demarcation criterion,-1.4944911643525387,0.8992466232650673,Demarcation criterion,Cluster 1
+Direct replication,-0.287142489535233,0.4709347270865134,Direct replication,Cluster 1
+Diversity,-0.21427624523041455,-1.1598923533284486,Diversity,Cluster 1
+Double consciousness,0.5639900793365493,-0.53201403755637,Double consciousness,Cluster 2
+Double-blind peer review,-0.5747571948782548,2.2583080449724307,Double-blind peer review,Cluster 2
+Early career researchers (ECRs),0.7679070970170327,0.03100111201808864,Early career researchers (ECRs),Cluster 4
+Economic and societal impact,-0.30148381222186416,-0.41252794721179664,Economic and societal impact,Cluster 1
+Embargo Period,1.7090274660267397,-0.6860157567039245,Embargo Period,Cluster 4
+Epistemic uncertainty,-1.0877649331582333,1.1674454708419981,Epistemic uncertainty,Cluster 3
+Epistemology,-0.800180625631616,0.943080264877922,Epistemology,Cluster 1
+Equity,-0.5025618752239271,-0.8931103777336304,Equity,Cluster 1
+Equivalence Testing,-1.6086877699433204,1.0381285877674027,Equivalence Testing,Cluster 3
+Error detection,-1.3564715473695825,0.6681032651242487,Error detection,Cluster 3
+Evidence Synthesis,-0.2499406633416461,-0.09679514513373189,Evidence Synthesis,Cluster 1
+Exploratory data analysis,1.4151672130882398,-2.083908131813523,Exploratory data analysis,Cluster 3
+External Validity,-1.5266052559998817,0.6188930233754947,External Validity,Cluster 1
+FAIR principles,1.4008391616094293,-1.475913354000154,FAIR principles,Cluster 4
+FORRT,0.4632671466317442,0.4332133110030363,FORRT,Cluster 2
+Face validity,-1.783867794045336,1.0023859858313413,Face validity,Cluster 3
+Feminist psychology,-0.5135546270464744,-1.0488687058978818,Feminist psychology,Cluster 1
+First-last-author-emphasis norm (FLAE),-0.9337669903189934,-0.9054142812965067,First-last-author-emphasis norm (FLAE),Cluster 4
+Free Our Knowledge Platform,-0.5332962503288075,-0.12586072566452855,Free Our Knowledge Platform,Cluster 1
+GPower,-1.073426265268063,1.5219605803004796,GPower,Cluster 3
+Gaming (the system),-0.8380546264004272,0.48743106151099136,Gaming (the system),Cluster 1
+Garden of forking paths,-0.6492761720075482,-1.315345674727516,Garden of forking paths,Cluster 1
+General Data Protection Regulation (GDPR),0.9836759145318998,-0.6164054827691539,General Data Protection Regulation (GDPR),Cluster 4
+Generalizability,-0.7033939605439912,0.1892745904659392,Generalizability,Cluster 3
+Gift (or Guest) Authorship,0.2879644985413856,-1.0390139524340196,Gift (or Guest) Authorship,Cluster 4
+Git,-0.4107840179364741,-2.0022654189589453,Git,Cluster 1
+Goodhart’s Law,-0.4782721388538542,0.6478761865051408,Goodhart’s Law,Cluster 3
+H-index,1.8443177121310037,2.167060971081419,H-index,Cluster 3
+HARKing,-0.9713212468156698,-0.43872526618817753,HARKing,Cluster 3
+Hackathon,1.4001034583476208,0.2256632446952136,Hackathon,Cluster 2
+Hidden Moderators,0.7674214225734897,-0.7896804414192455,Hidden Moderators,Cluster 1
+Hypothesis,-1.246197152533684,0.7491648903616127,Hypothesis,Cluster 1
+Ideological bias,-0.8176048093268724,-0.3481959983037146,Ideological bias,Cluster 1
+Incentive structure,-0.672353379084857,0.38150092556884485,Incentive structure,Cluster 2
+Inclusion,-0.03697911486724692,-1.2385099246462585,Inclusion,Cluster 1
+Induction,-0.7828205200944369,-0.5336945640901163,Induction,Cluster 1
+Interaction Fallacy,-0.5025479564722373,-0.9403974726735507,Interaction Fallacy,Cluster 1
+Interlocking,-0.1546444410861616,-1.1380671254586268,Interlocking,Cluster 1
+Internal Validity,-1.534048156759603,0.8565957977246492,Internal Validity,Cluster 1
+Intersectionality,-0.2746573730092958,-1.0737316699579187,Intersectionality,Cluster 1
+JASP,1.874787561846511,-1.926840916401389,JASP,Cluster 4
+JISC Open Policy Finder (formerly Sherpa services),1.7531371977557617,-0.9563942033904047,JISC Open Policy Finder (formerly Sherpa services),Cluster 4
+JSON file,0.9812254418849014,-1.779653199906756,JSON file,Cluster 4
+JabRef,-0.8022212293298603,-1.4814847112245408,JabRef,Cluster 4
+Jamovi,1.941980648114916,-1.9366887004835436,Jamovi,Cluster 4
+Journal Impact Factor™,1.8549981825732114,2.173910042651017,Journal Impact Factor™,Cluster 3
+Knowledge acquisition,-0.4976596718385151,0.5636343388998838,Knowledge acquisition,Cluster 1
+Likelihood Principle,-1.9033531099492134,0.12420783587932949,Likelihood Principle,Cluster 1
+Likelihood function,-2.1321662876032423,-0.46920507392895594,Likelihood function,Cluster 3
+Literature Review,1.027388370198488,1.6106404307523814,Literature Review,Cluster 2
+Manel,0.11990900546500338,-1.1136117966882237,Manel,Cluster 2
+Many Labs,-0.13862552626377944,1.0293617122033667,Many Labs,Cluster 2
+Many authors,1.4423128594656518,0.5131350963222031,Many authors,Cluster 2
+Massive Open Online Courses (MOOCs),0.5080296120602164,0.42858754793507603,Massive Open Online Courses (MOOCs),Cluster 4
+Massively Open Online Papers (MOOPs),1.26669918800647,-0.016527717818583865,Massively Open Online Papers (MOOPs),Cluster 4
+Matthew effect (in science),-0.22206817271003132,-0.6211541965753002,Matthew effect (in science),Cluster 3
+Meta-analysis,-0.033388937614096115,1.764695507515939,Meta-analysis,Cluster 3
+Meta-science or Meta-research,0.4648613970593374,1.2829255325744802,Meta-science or Meta-research,Cluster 2
+Metadata,1.2005526334965282,-1.9377639434775957,Metadata,Cluster 4
+Model (philosophy),-1.0068508079459635,0.42755453322715886,Model (philosophy),Cluster 3
+Multi-Analyst Studies,0.03858622388181043,1.8399863651033725,Multi-Analyst Studies,Cluster 3
+Multiplicity,-0.64355101439262,-0.7396700312723989,Multiplicity,Cluster 1
+Multiverse analysis,-0.809296431339015,0.28800326889006067,Multiverse analysis,Cluster 1
+Name Ambiguity Problem,-0.5823132271883003,-0.7894505721409704,Name Ambiguity Problem,Cluster 1
+Named entity-based Text Anonymization for Open Science (NETANOS),0.9421892049916698,-0.7935601111812745,Named entity-based Text Anonymization for Open Science (NETANOS),Cluster 4
+"Non-Intervention, Reproducible, and Open Systematic Reviews (NIRO-SR)",0.6755888796706913,1.7129426461778878,"Non-Intervention, Reproducible, and Open Systematic Reviews (NIRO-SR)",Cluster 2
+Null Hypothesis Significance Testing (NHST),-1.890502618912488,1.409000447405042,Null Hypothesis Significance Testing (NHST),Cluster 3
+ORCID (Open Researcher and Contributor ID),1.2319777720889125,-1.1618778757935015,ORCID (Open Researcher and Contributor ID),Cluster 4
+Objectivity,-1.261508935697229,-0.13085356724309838,Objectivity,Cluster 1
+Ontology (Artificial Intelligence),-0.8610223248127289,0.21865112236584405,Ontology (Artificial Intelligence),Cluster 1
+Open Code,2.0530727803643525,-1.313248049541096,Open Code,Cluster 4
+Open Data,1.438402484642065,-1.6781927045256795,Open Data,Cluster 4
+Open Educational Resources (OER) Commons,0.7437497887797813,0.43075819770209045,Open Educational Resources (OER) Commons,Cluster 4
+Open Licenses,-0.1821430755924318,-1.5481977942457366,Open Licenses,Cluster 1
+Open Material,1.8754043404530356,-1.2506396529572912,Open Material,Cluster 4
+Open Peer Review,0.20703362528547675,0.3057238841852372,Open Peer Review,Cluster 1
+Open Scholarship,-0.1052035824264923,-1.3523843569257947,Open Scholarship,Cluster 2
+Open Scholarship Knowledge Base,0.7996506404798147,0.4096915625460441,Open Scholarship Knowledge Base,Cluster 4
+Open Science,0.10719005619487998,0.8258877705516995,Open Science,Cluster 4
+Open Science Framework,1.8818405354421608,-1.4128437622118926,Open Science Framework,Cluster 4
+Open Source software,2.0432067622132433,-1.4944385160427605,Open Source software,Cluster 4
+Open access,1.6470395887609728,-0.6864406478087559,Open access,Cluster 4
+Open washing,2.1500472149370333,-1.610569987825585,Open washing,Cluster 4
+OpenNeuro,0.12519156113026142,-1.5441434805328986,OpenNeuro,Cluster 4
+Optional Stopping,0.29268513559509124,1.3126816138582371,Optional Stopping,Cluster 3
+Overlay Journal,-1.3779323641387808,-1.1623925958490833,Overlay Journal,Cluster 4
+P-curve,-1.3124217025523937,-1.1090927420416763,P-curve,Cluster 1
+PARKing,-0.42244076317893064,-1.2075088598992345,PARKing,Cluster 1
+PCI (Peer Community In),1.7466832689208776,0.8677251794629818,PCI (Peer Community In),Cluster 2
+PCI Registered Reports,1.6514606833941006,0.8844757538668402,PCI Registered Reports,Cluster 2
+PREPARE Guidelines,-0.40470633398740663,-1.5610678491873113,PREPARE Guidelines,Cluster 1
+PRO (peer review openness) initiative,2.2453468958567973,-0.9098055087706893,PRO (peer review openness) initiative,Cluster 4
+Papermill,0.18814459395488914,1.0931751383320423,Papermill,Cluster 4
+Paradata,1.096387428000642,-1.9082003796270233,Paradata,Cluster 3
+Participatory Research,1.3110569125859701,0.8874676993615971,Participatory Research,Cluster 2
+Patient and Public Involvement (PPI),1.1200982916104598,1.1958967256534152,Patient and Public Involvement (PPI),Cluster 2
+Paywall,1.379123979578175,-0.8497026550667168,Paywall,Cluster 4
+Plan S,-0.542015406882931,-0.3292594071562045,Plan S,Cluster 1
+Positionality,-0.04230300756495797,0.037135819752452726,Positionality,Cluster 1
+Positionality Map,0.06370197389975019,0.1245239422717983,Positionality Map,Cluster 2
+Post Hoc,-1.1944093060535952,0.8320407408350866,Post Hoc,Cluster 3
+Post Publication Peer Review,1.8558740787072754,-0.10547219347961834,Post Publication Peer Review,Cluster 1
+Posterior distribution,-2.1202888356154386,-0.42663173027449286,Posterior distribution,Cluster 3
+Predatory Publishing,1.3235234586799507,-0.5734782972830204,Predatory Publishing,Cluster 4
+Preprint,1.8386596722057322,-0.028850565082420898,Preprint,Cluster 4
+Preregistration,0.6162583658347263,0.8075738460107448,Preregistration,Cluster 1
+Preregistration Pledge,1.2058781512650256,1.0476092010207967,Preregistration Pledge,Cluster 2
+Prior distribution,-2.097650668729134,-0.3383311299267333,Prior distribution,Cluster 3
+Pseudonymisation,0.8663077450349377,-0.8856542470536775,Pseudonymisation,Cluster 4
+Pseudoreplication,-0.13020582132421854,1.692547231040273,Pseudoreplication,Cluster 3
+Psychometric meta-analysis,-0.2848136515998574,2.0522423041166205,Psychometric meta-analysis,Cluster 3
+PubPeer,-0.9674371188914472,-1.2377174296197218,PubPeer,Cluster 1
+Public Trust in Science,0.7584618162194401,-0.35493295697974436,Public Trust in Science,Cluster 1
+Publication bias (File Drawer Problem),-0.3879332198231733,2.018354554280236,Publication bias (File Drawer Problem),Cluster 3
+Publish or Perish,-0.9252780073085543,-1.036129836189455,Publish or Perish,Cluster 1
+Python,-0.42135793691414314,-2.0292947631816114,Python,Cluster 1
+Qualitative research,-0.05737253344168902,1.5462958842233157,Qualitative research,Cluster 2
+Quantitative research,-0.1946149849153329,1.5490172230136279,Quantitative research,Cluster 3
+Questionable Measurement Practices (QMP),-0.986508774793494,1.6111013536597532,Questionable Measurement Practices (QMP),Cluster 3
+Questionable Research Practices or Questionable Reporting Practices (QRPs),-0.17189578996804933,1.6647734037104966,Questionable Research Practices or Questionable Reporting Practices (QRPs),Cluster 3
+R,1.9508193959404312,-1.9237175282267727,R,Cluster 4
+RIOT Science Club,-0.9444058194371614,-0.9415244582270208,RIOT Science Club,Cluster 1
+Red Teams,1.183075893063675,-0.0021763103586329713,Red Teams,Cluster 2
+Reflexivity,-1.2620682100212788,0.41180755476372866,Reflexivity,Cluster 1
+Registered Report,0.6544913572151394,0.7165902531535469,Registered Report,Cluster 4
+Registry of Research Data Repositories,0.831486534415574,-1.5129640729627247,Registry of Research Data Repositories,Cluster 1
+Reliability,-1.9528583505350081,0.8119811045913121,Reliability,Cluster 1
+Repeatability,-2.0367775594108375,0.7614941110349659,Repeatability,Cluster 3
+RepliCATs project,-0.2688317291676663,1.0865834680340962,RepliCATs project,Cluster 2
+Replicability,-0.8052547711503166,1.2265856967602968,Replicability,Cluster 3
+Replication Markets,-0.8226297539518157,-1.587972008848667,Replication Markets,Cluster 1
+Reporting Guideline,0.7014680618204485,1.7269771364866666,Reporting Guideline,Cluster 2
+Repository,1.3932934172622806,-1.5777798766414988,Repository,Cluster 4
+ReproducibiliTea,1.2721607256618395,1.0131745583040446,ReproducibiliTea,Cluster 2
+Reproducibility,-1.9103284237536426,0.6291553877834718,Reproducibility,Cluster 3
+Reproducibility Network,0.6858671144461059,-0.21401624761667737,Reproducibility Network,Cluster 2
+Reproducibility crisis (aka Replicability or replication crisis),0.7926080666492696,1.095877095821976,Reproducibility crisis (aka Replicability or replication crisis),Cluster 2
+Research Contribution Metric (*p*),-0.425718608311934,-1.687545374111772,Research Contribution Metric (*p*),Cluster 1
+Research Cycle,-0.6850297533249092,-0.5003341567757862,Research Cycle,Cluster 1
+Research Data Management,-1.785401340247068,0.3074053882030028,Research Data Management,Cluster 1
+Research Protocol,0.8544916228744093,1.3622529626543387,Research Protocol,Cluster 2
+Research integrity,1.305989902033235,0.4965788051282072,Research integrity,Cluster 2
+Research workflow,-0.6418005288078206,-0.4375056814808358,Research workflow,Cluster 1
+Researcher degrees of freedom,0.028351488480189424,1.6769406729185206,Researcher degrees of freedom,Cluster 3
+Responsible Research and Innovation,-0.2756884103842765,-0.025241440508007695,Responsible Research and Innovation,Cluster 2
+Reverse p-hacking,-1.2197719287443256,-0.29552930216748785,Reverse p-hacking,Cluster 1
+Robustness (analyses),-0.9552122929221394,-1.3788013291946422,Robustness (analyses),Cluster 1
+STRANGE,-0.8486215744019887,-1.4734149266104055,STRANGE,Cluster 1
+Salami slicing,0.26565503722402006,1.3325638201601222,Salami slicing,Cluster 1
+Scooping,-1.235190619346855,-0.28638178789900204,Scooping,Cluster 1
+Semantometrics,1.8209478369595287,2.292202449273199,Semantometrics,Cluster 3
+Sensitive research,-1.1844844110214998,-1.2157130801296507,Sensitive research,Cluster 1
+Sequence-determines-credit approach (SDC),-0.9747096369755406,-0.7879558894834273,Sequence-determines-credit approach (SDC),Cluster 4
+Single-blind peer review,-1.1333491227263535,-1.022181302472709,Single-blind peer review,Cluster 1
+Slow science,-0.18222622185548953,-1.6521844030580868,Slow science,Cluster 4
+Social class,0.42738952165156174,-0.3618669627877411,Social class,Cluster 3
+Social integration,0.5683289303277457,-0.5340449184869185,Social integration,Cluster 1
+"Society for Open, Reliable, and Transparent Ecology and Evolutionary biology (SORTEE)",1.5889510525120114,0.6001153139790316,"Society for Open, Reliable, and Transparent Ecology and Evolutionary biology (SORTEE)",Cluster 2
+Society for the Improvement of Psychological Science (SIPS),1.1068665962278246,0.7625959271318408,Society for the Improvement of Psychological Science (SIPS),Cluster 2
+Specification Curve Analysis,-1.094140270562697,0.08154470174221373,Specification Curve Analysis,Cluster 1
+Statistical Assumptions,-1.5298842468679803,-0.20270962591777675,Statistical Assumptions,Cluster 3
+Statistical power,-2.169453003299507,1.495095242670823,Statistical power,Cluster 3
+Statistical significance,-2.0967997721906793,1.4323206304117853,Statistical significance,Cluster 3
+Statistical validity,-1.069615015194496,0.7331504066859148,Statistical validity,Cluster 3
+StudySwap,1.4349110820778135,0.9189293314176966,StudySwap,Cluster 4
+Systematic Review,0.639327047515514,1.7691263991097212,Systematic Review,Cluster 2
+TRUST Principles,0.8826956525311331,-0.8750679418408949,TRUST Principles,Cluster 1
+Tenzing,0.43946507796667955,-1.1622205492023332,Tenzing,Cluster 4
+The Troubling Trio,-0.6146137240488079,-1.8277026896187156,The Troubling Trio,Cluster 1
+Theory,-0.9993154682194012,0.6240279146033381,Theory,Cluster 1
+Theory building,-0.9728099956388698,0.6304991960864116,Theory building,Cluster 1
+Transparency,-0.13989170258646944,-1.7195939430099079,Transparency,Cluster 1
+Transparency Checklist,1.9515759565541955,0.30445824350355233,Transparency Checklist,Cluster 2
+Triple-blind peer review,-0.657078857899049,2.3474541511270255,Triple-blind peer review,Cluster 2
+Type I error,-2.077576624676336,1.4305364326807746,Type I error,Cluster 3
+Type II error,-2.111413140255056,1.4614439669701615,Type II error,Cluster 3
+Type M error,-2.1398191767301933,1.4997430558947957,Type M error,Cluster 3
+Type S error,-1.6986006573461054,0.5124761550344038,Type S error,Cluster 1
+Under-representation,0.42586236498627805,-0.3112747501755706,Under-representation,Cluster 2
+Universal design for learning (UDL),0.5431655229830463,0.2867961063988915,Universal design for learning (UDL),Cluster 2
+Validity,-1.805696862346588,0.7429717878447406,Validity,Cluster 1
+Version control,0.509137252738082,-2.056189013720246,Version control,Cluster 4
+Webometrics,1.6578483440124385,2.296973493096877,Webometrics,Cluster 3
+Z-Curve,-1.4338929965222613,-0.9664927069821518,Z-Curve,Cluster 3
+Zenodo,1.7350020886273168,-1.4364878083708923,Zenodo,Cluster 4
+i10-index,1.861372927747455,2.246169295585694,i10-index,Cluster 3
+p*-hacking,0.19530936922152708,1.714986357496785,p*-hacking,Cluster 3
+p*-value,-2.1844935371238483,1.3396504707087005,p*-value,Cluster 3

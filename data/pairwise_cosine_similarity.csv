@@ -1,0 +1,1595 @@
+term,def_ID1,def_ID2,cosine_similarity,concept
+AMNESIA,AMNESIA_1,AMNESIA_2,0.2758698209287198,NA
+AMNESIA,AMNESIA_1,AMNESIA_4,0.05588260063469432,NA
+AMNESIA,AMNESIA_2,AMNESIA_4,0.11941615117279089,NA
+ARRIVE Guidelines,ARRIVE Guidelines_1,ARRIVE Guidelines_3,-0.005204508224350028,NA
+ARRIVE Guidelines,ARRIVE Guidelines_1,ARRIVE Guidelines_4,-0.061310106385343746,NA
+ARRIVE Guidelines,ARRIVE Guidelines_3,ARRIVE Guidelines_4,0.17050363241452288,NA
+Academic Impact,Academic Impact_1,Academic Impact_2,0.33895422696234623,NA
+Accessibility,Accessibility_1,Accessibility_2,0.32411448098735396,NA
+Accessibility,Accessibility_1,Accessibility_3,0.41999862147105155,NA
+Accessibility,Accessibility_2,Accessibility_3,0.3030829489591579,NA
+Ad hominem bias,Ad hominem bias_1,Ad hominem bias_2,0.48599554509786785,NA
+Ad hominem bias,Ad hominem bias_1,Ad hominem bias_3,0.20500385153901973,NA
+Ad hominem bias,Ad hominem bias_1,Ad hominem bias_4,0.2345204236543958,NA
+Ad hominem bias,Ad hominem bias_1,Ad hominem bias_5,0.4212014246141234,NA
+Ad hominem bias,Ad hominem bias_2,Ad hominem bias_3,0.2750452216527613,NA
+Ad hominem bias,Ad hominem bias_2,Ad hominem bias_4,0.4922967106328068,NA
+Ad hominem bias,Ad hominem bias_2,Ad hominem bias_5,0.31372623568191516,NA
+Ad hominem bias,Ad hominem bias_3,Ad hominem bias_4,0.18592818679234707,NA
+Ad hominem bias,Ad hominem bias_3,Ad hominem bias_5,0.2445349789191697,NA
+Ad hominem bias,Ad hominem bias_4,Ad hominem bias_5,0.15969951571861193,NA
+Adversarial (collaborative) commentary,Adversarial (collaborative) commentary_1,Adversarial (collaborative) commentary_2,0.3710314652446213,NA
+Adversarial (collaborative) commentary,Adversarial (collaborative) commentary_1,Adversarial (collaborative) commentary_3,0.2340860459504624,NA
+Adversarial (collaborative) commentary,Adversarial (collaborative) commentary_2,Adversarial (collaborative) commentary_3,0.5669226089408059,NA
+Adversarial collaboration,Adversarial collaboration_1,Adversarial collaboration_2,0.6050747473782206,NA
+Adversarial collaboration,Adversarial collaboration_1,Adversarial collaboration_3,0.2563822442358867,NA
+Adversarial collaboration,Adversarial collaboration_2,Adversarial collaboration_3,0.410748488344405,NA
+Altmetrics,Altmetrics_1,Altmetrics_2,0.5411602887672734,NA
+Anonymity,Anonymity_1,Anonymity_2,0.4136799470857526,NA
+Anonymity,Anonymity_1,Anonymity_3,0.4546429083905486,NA
+Anonymity,Anonymity_1,Anonymity_4,0.10198885332166484,NA
+Anonymity,Anonymity_2,Anonymity_3,0.664000776316536,NA
+Anonymity,Anonymity_2,Anonymity_4,0.3584915483797211,NA
+Anonymity,Anonymity_3,Anonymity_4,0.006220802599087177,NA
+Authorship,Authorship_1,Authorship_2,0.45024601372179357,NA
+Authorship,Authorship_1,Authorship_3,0.18019338823010778,NA
+Authorship,Authorship_2,Authorship_3,0.05483821169181282,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_2,0.022770792242991694,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_3,0.026290442818745215,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_4,0.10181163052319778,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_5,0.11444485583174381,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_6,-0.006605779238405019,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_7,0.06967496729475138,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_8,-0.03260539819134472,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_9,-0.01196725321846814,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_10,-0.12038972489052772,NA
+BIDS data structure,BIDS data structure_1,BIDS data structure_11,-0.09506567812124317,NA
+BIDS data structure,BIDS data structure_2,BIDS data structure_3,0.14237198687002667,NA
+BIDS data structure,BIDS data structure_2,BIDS data structure_4,0.5987930067976405,NA
+BIDS data structure,BIDS data structure_2,BIDS data structure_5,0.1558294338664538,NA
+BIDS data structure,BIDS data structure_2,BIDS data structure_6,0.3647519809631916,NA
+BIDS data structure,BIDS data structure_2,BIDS data structure_7,0.3641793370283901,NA
+BIDS data structure,BIDS data structure_2,BIDS data structure_8,0.32291422353172644,NA
+BIDS data structure,BIDS data structure_2,BIDS data structure_9,0.055340326030370715,NA
+BIDS data structure,BIDS data structure_2,BIDS data structure_10,0.023385345004504923,NA
+BIDS data structure,BIDS data structure_2,BIDS data structure_11,-0.10198579902360984,NA
+BIDS data structure,BIDS data structure_3,BIDS data structure_4,0.20252082127369217,NA
+BIDS data structure,BIDS data structure_3,BIDS data structure_5,0.08988838124196208,NA
+BIDS data structure,BIDS data structure_3,BIDS data structure_6,0.16205341717233268,NA
+BIDS data structure,BIDS data structure_3,BIDS data structure_7,0.29382142524897803,NA
+BIDS data structure,BIDS data structure_3,BIDS data structure_8,0.5920398299500144,NA
+BIDS data structure,BIDS data structure_3,BIDS data structure_9,0.03572108148361062,NA
+BIDS data structure,BIDS data structure_3,BIDS data structure_10,0.24027233926764813,NA
+BIDS data structure,BIDS data structure_3,BIDS data structure_11,0.3073096679085281,NA
+BIDS data structure,BIDS data structure_4,BIDS data structure_5,0.1940336612654681,NA
+BIDS data structure,BIDS data structure_4,BIDS data structure_6,0.3744190853782668,NA
+BIDS data structure,BIDS data structure_4,BIDS data structure_7,0.4475096567647553,NA
+BIDS data structure,BIDS data structure_4,BIDS data structure_8,0.33542290856360657,NA
+BIDS data structure,BIDS data structure_4,BIDS data structure_9,0.033977633149677826,NA
+BIDS data structure,BIDS data structure_4,BIDS data structure_10,-0.08369265373529153,NA
+BIDS data structure,BIDS data structure_4,BIDS data structure_11,-0.15794941255004974,NA
+BIDS data structure,BIDS data structure_5,BIDS data structure_6,0.19622659481483243,NA
+BIDS data structure,BIDS data structure_5,BIDS data structure_7,0.1905232769702401,NA
+BIDS data structure,BIDS data structure_5,BIDS data structure_8,0.20271505935499884,NA
+BIDS data structure,BIDS data structure_5,BIDS data structure_9,0.13763338570712566,NA
+BIDS data structure,BIDS data structure_5,BIDS data structure_10,0.06007541168229145,NA
+BIDS data structure,BIDS data structure_5,BIDS data structure_11,0.004928030333153976,NA
+BIDS data structure,BIDS data structure_6,BIDS data structure_7,0.44618958185362545,NA
+BIDS data structure,BIDS data structure_6,BIDS data structure_8,0.22434952711787054,NA
+BIDS data structure,BIDS data structure_6,BIDS data structure_9,0.0414837118343086,NA
+BIDS data structure,BIDS data structure_6,BIDS data structure_10,-0.034256639800529703,NA
+BIDS data structure,BIDS data structure_6,BIDS data structure_11,-0.005393524961114199,NA
+BIDS data structure,BIDS data structure_7,BIDS data structure_8,0.4289698219423148,NA
+BIDS data structure,BIDS data structure_7,BIDS data structure_9,0.030416976341209954,NA
+BIDS data structure,BIDS data structure_7,BIDS data structure_10,0.011526482460406802,NA
+BIDS data structure,BIDS data structure_7,BIDS data structure_11,-0.02419592229670351,NA
+BIDS data structure,BIDS data structure_8,BIDS data structure_9,0.16031970608642168,NA
+BIDS data structure,BIDS data structure_8,BIDS data structure_10,0.08304249120693329,NA
+BIDS data structure,BIDS data structure_8,BIDS data structure_11,0.07715446387191752,NA
+BIDS data structure,BIDS data structure_9,BIDS data structure_10,0.16127650370600882,NA
+BIDS data structure,BIDS data structure_9,BIDS data structure_11,0.07577042040563252,NA
+BIDS data structure,BIDS data structure_10,BIDS data structure_11,0.48729798245696415,NA
+BIZARRE,BIZARRE_1,BIZARRE_2,0.30125994141385865,NA
+BIZARRE,BIZARRE_1,BIZARRE_3,0.028773839356226516,NA
+BIZARRE,BIZARRE_2,BIZARRE_3,0.12783701862739727,NA
+Badges (Open Science),Badges (Open Science)_1,Badges (Open Science)_2,0.10370031695549445,NA
+Badges (Open Science),Badges (Open Science)_1,Badges (Open Science)_3,0.056927348107586775,NA
+Badges (Open Science),Badges (Open Science)_2,Badges (Open Science)_3,0.0919965615753253,NA
+Bayes Factor,Bayes Factor_1,Bayes Factor_2,0.29334956157492276,NA
+Bayesian Inference,Bayesian Inference_1,Bayesian Inference_2,0.36297342250921505,NA
+Bayesian Inference,Bayesian Inference_1,Bayesian Inference_3,0.46493503383438445,NA
+Bayesian Inference,Bayesian Inference_2,Bayesian Inference_3,0.5328656294255828,NA
+Bracketing Interviews,Bracketing Interviews_1,Bracketing Interviews_2,0.23587632232499442,NA
+CARKing,CARKing_1,CARKing_2,0.28087151421543316,NA
+CARKing,CARKing_1,CARKing_3,0.2840741947241107,NA
+CARKing,CARKing_2,CARKing_3,0.8344329822627726,NA
+CRediT,CRediT_1,CRediT_2,0.04929060508731005,NA
+CRediT,CRediT_1,CRediT_3,0.07650548486376013,NA
+CRediT,CRediT_1,CRediT_4,0.07997324496553586,NA
+CRediT,CRediT_1,CRediT_5,0.30090554618792,NA
+CRediT,CRediT_1,CRediT_6,0.1306271825072296,NA
+CRediT,CRediT_1,CRediT_7,0.07780649109107128,NA
+CRediT,CRediT_1,CRediT_8,0.09831881015994391,NA
+CRediT,CRediT_1,CRediT_9,0.27530318639703444,NA
+CRediT,CRediT_1,CRediT_10,0.14648887842328986,NA
+CRediT,CRediT_1,CRediT_11,0.13989356390209565,NA
+CRediT,CRediT_2,CRediT_3,0.12587976318964814,NA
+CRediT,CRediT_2,CRediT_4,0.1742059119133048,NA
+CRediT,CRediT_2,CRediT_5,0.19434722688242928,NA
+CRediT,CRediT_2,CRediT_6,0.15607725840953615,NA
+CRediT,CRediT_2,CRediT_7,0.4380331018976422,NA
+CRediT,CRediT_2,CRediT_8,0.12368154518013634,NA
+CRediT,CRediT_2,CRediT_9,0.1341563835553413,NA
+CRediT,CRediT_2,CRediT_10,0.012392192924794768,NA
+CRediT,CRediT_2,CRediT_11,0.07314124238580709,NA
+CRediT,CRediT_3,CRediT_4,0.11066645218381062,NA
+CRediT,CRediT_3,CRediT_5,0.21458883959765687,NA
+CRediT,CRediT_3,CRediT_6,0.24750398326259232,NA
+CRediT,CRediT_3,CRediT_7,0.31296811372539385,NA
+CRediT,CRediT_3,CRediT_8,0.08084887877366019,NA
+CRediT,CRediT_3,CRediT_9,0.12273666288697214,NA
+CRediT,CRediT_3,CRediT_10,0.05065089826003468,NA
+CRediT,CRediT_3,CRediT_11,0.47392418389818536,NA
+CRediT,CRediT_4,CRediT_5,0.2738461375776808,NA
+CRediT,CRediT_4,CRediT_6,0.10872717239514922,NA
+CRediT,CRediT_4,CRediT_7,0.07096101581863747,NA
+CRediT,CRediT_4,CRediT_8,0.12509279173530055,NA
+CRediT,CRediT_4,CRediT_9,0.1363256471004598,NA
+CRediT,CRediT_4,CRediT_10,-0.006533426454246231,NA
+CRediT,CRediT_4,CRediT_11,0.1776651610487237,NA
+CRediT,CRediT_5,CRediT_6,0.3337785153505724,NA
+CRediT,CRediT_5,CRediT_7,0.23239992846500496,NA
+CRediT,CRediT_5,CRediT_8,0.44329135842355005,NA
+CRediT,CRediT_5,CRediT_9,0.6689127056592421,NA
+CRediT,CRediT_5,CRediT_10,0.07679206564814729,NA
+CRediT,CRediT_5,CRediT_11,0.20612765222543306,NA
+CRediT,CRediT_6,CRediT_7,0.18330087361936495,NA
+CRediT,CRediT_6,CRediT_8,0.3328815531426347,NA
+CRediT,CRediT_6,CRediT_9,0.3464735712054664,NA
+CRediT,CRediT_6,CRediT_10,0.07276832511016997,NA
+CRediT,CRediT_6,CRediT_11,0.3121636220008621,NA
+CRediT,CRediT_7,CRediT_8,0.1309635797974361,NA
+CRediT,CRediT_7,CRediT_9,0.14804919563250185,NA
+CRediT,CRediT_7,CRediT_10,0.1163039616249253,NA
+CRediT,CRediT_7,CRediT_11,0.12037548407895929,NA
+CRediT,CRediT_8,CRediT_9,0.44319221646926077,NA
+CRediT,CRediT_8,CRediT_10,0.03784978144554087,NA
+CRediT,CRediT_8,CRediT_11,0.07254340098811851,NA
+CRediT,CRediT_9,CRediT_10,0.06595196249199065,NA
+CRediT,CRediT_9,CRediT_11,0.11078291977917448,NA
+CRediT,CRediT_10,CRediT_11,0.05346770367434168,NA
+Center for Open Science (COS),Center for Open Science (COS)_1,Center for Open Science (COS)_2,-0.027697124610573585,NA
+Center for Open Science (COS),Center for Open Science (COS)_1,Center for Open Science (COS)_3,0.05736688366562753,NA
+Center for Open Science (COS),Center for Open Science (COS)_1,Center for Open Science (COS)_4,0.0704620863210007,NA
+Center for Open Science (COS),Center for Open Science (COS)_1,Center for Open Science (COS)_5,0.018496547306031397,NA
+Center for Open Science (COS),Center for Open Science (COS)_1,Center for Open Science (COS)_6,0.07732995435916157,NA
+Center for Open Science (COS),Center for Open Science (COS)_1,Center for Open Science (COS)_7,0.02346731843039832,NA
+Center for Open Science (COS),Center for Open Science (COS)_1,Center for Open Science (COS)_8,0.10852533393100805,NA
+Center for Open Science (COS),Center for Open Science (COS)_1,Center for Open Science (COS)_9,-0.007198108437780935,NA
+Center for Open Science (COS),Center for Open Science (COS)_1,Center for Open Science (COS)_10,0.061495579722346795,NA
+Center for Open Science (COS),Center for Open Science (COS)_2,Center for Open Science (COS)_3,0.09115613806281003,NA
+Center for Open Science (COS),Center for Open Science (COS)_2,Center for Open Science (COS)_4,0.1074894324291958,NA
+Center for Open Science (COS),Center for Open Science (COS)_2,Center for Open Science (COS)_5,0.09604451863561274,NA
+Center for Open Science (COS),Center for Open Science (COS)_2,Center for Open Science (COS)_6,0.09258686136253325,NA
+Center for Open Science (COS),Center for Open Science (COS)_2,Center for Open Science (COS)_7,0.21400524318329728,NA
+Center for Open Science (COS),Center for Open Science (COS)_2,Center for Open Science (COS)_8,0.14844518986588434,NA
+Center for Open Science (COS),Center for Open Science (COS)_2,Center for Open Science (COS)_9,0.35882727391884073,NA
+Center for Open Science (COS),Center for Open Science (COS)_2,Center for Open Science (COS)_10,0.21068994613170283,NA
+Center for Open Science (COS),Center for Open Science (COS)_3,Center for Open Science (COS)_4,0.14253751643274318,NA
+Center for Open Science (COS),Center for Open Science (COS)_3,Center for Open Science (COS)_5,0.09811910887373597,NA
+Center for Open Science (COS),Center for Open Science (COS)_3,Center for Open Science (COS)_6,0.27717761267929397,NA
+Center for Open Science (COS),Center for Open Science (COS)_3,Center for Open Science (COS)_7,8.719422535582276e-4,NA
+Center for Open Science (COS),Center for Open Science (COS)_3,Center for Open Science (COS)_8,0.2280840229033217,NA
+Center for Open Science (COS),Center for Open Science (COS)_3,Center for Open Science (COS)_9,0.13338390153772256,NA
+Center for Open Science (COS),Center for Open Science (COS)_3,Center for Open Science (COS)_10,0.22277438403555458,NA
+Center for Open Science (COS),Center for Open Science (COS)_4,Center for Open Science (COS)_5,0.29677398660703014,NA
+Center for Open Science (COS),Center for Open Science (COS)_4,Center for Open Science (COS)_6,0.2516612386101748,NA
+Center for Open Science (COS),Center for Open Science (COS)_4,Center for Open Science (COS)_7,0.10878053494971937,NA
+Center for Open Science (COS),Center for Open Science (COS)_4,Center for Open Science (COS)_8,0.21189625239270915,NA
+Center for Open Science (COS),Center for Open Science (COS)_4,Center for Open Science (COS)_9,0.14387084536135558,NA
+Center for Open Science (COS),Center for Open Science (COS)_4,Center for Open Science (COS)_10,0.18488669541043098,NA
+Center for Open Science (COS),Center for Open Science (COS)_5,Center for Open Science (COS)_6,0.07684600280293946,NA
+Center for Open Science (COS),Center for Open Science (COS)_5,Center for Open Science (COS)_7,0.17920239703717675,NA
+Center for Open Science (COS),Center for Open Science (COS)_5,Center for Open Science (COS)_8,0.10076400426344169,NA
+Center for Open Science (COS),Center for Open Science (COS)_5,Center for Open Science (COS)_9,0.06397852211408046,NA
+Center for Open Science (COS),Center for Open Science (COS)_5,Center for Open Science (COS)_10,0.12805127779527523,NA
+Center for Open Science (COS),Center for Open Science (COS)_6,Center for Open Science (COS)_7,0.1027117434267181,NA
+Center for Open Science (COS),Center for Open Science (COS)_6,Center for Open Science (COS)_8,0.20994085091852338,NA
+Center for Open Science (COS),Center for Open Science (COS)_6,Center for Open Science (COS)_9,0.16874466949149972,NA
+Center for Open Science (COS),Center for Open Science (COS)_6,Center for Open Science (COS)_10,0.1269082091720609,NA
+Center for Open Science (COS),Center for Open Science (COS)_7,Center for Open Science (COS)_8,0.13569575432089914,NA
+Center for Open Science (COS),Center for Open Science (COS)_7,Center for Open Science (COS)_9,0.09761166729203098,NA
+Center for Open Science (COS),Center for Open Science (COS)_7,Center for Open Science (COS)_10,0.13665091338943886,NA
+Center for Open Science (COS),Center for Open Science (COS)_8,Center for Open Science (COS)_9,0.31935677332964174,NA
+Center for Open Science (COS),Center for Open Science (COS)_8,Center for Open Science (COS)_10,0.20852422870322695,NA
+Center for Open Science (COS),Center for Open Science (COS)_9,Center for Open Science (COS)_10,0.14013742857660152,NA
+Citation Diversity Statement,Citation Diversity Statement_1,Citation Diversity Statement_2,-0.03403367704235865,NA
+Citation bias,Citation bias_1,Citation bias_2,0.16632687979879282,NA
+Citation bias,Citation bias_1,Citation bias_3,0.01507563921477771,NA
+Citation bias,Citation bias_1,Citation bias_4,-0.10727402036654296,NA
+Citation bias,Citation bias_1,Citation bias_5,0.013026437430590138,NA
+Citation bias,Citation bias_1,Citation bias_6,0.0011621227154285153,NA
+Citation bias,Citation bias_1,Citation bias_7,0.24778653887243504,NA
+Citation bias,Citation bias_1,Citation bias_8,8.84170118741415e-4,NA
+Citation bias,Citation bias_1,Citation bias_9,0.03450932001829823,NA
+Citation bias,Citation bias_1,Citation bias_10,0.4162317428312185,NA
+Citation bias,Citation bias_1,Citation bias_11,0.4079073121883564,NA
+Citation bias,Citation bias_2,Citation bias_3,0.31614879157270537,NA
+Citation bias,Citation bias_2,Citation bias_4,0.11994951213634457,NA
+Citation bias,Citation bias_2,Citation bias_5,0.06654254657281738,NA
+Citation bias,Citation bias_2,Citation bias_6,0.067471012558065,NA
+Citation bias,Citation bias_2,Citation bias_7,0.03780472872557831,NA
+Citation bias,Citation bias_2,Citation bias_8,0.24701637829940223,NA
+Citation bias,Citation bias_2,Citation bias_9,0.11519351128523433,NA
+Citation bias,Citation bias_2,Citation bias_10,0.40555007861506104,NA
+Citation bias,Citation bias_2,Citation bias_11,0.35138256999089185,NA
+Citation bias,Citation bias_3,Citation bias_4,0.1955492913195073,NA
+Citation bias,Citation bias_3,Citation bias_5,0.14547028982636792,NA
+Citation bias,Citation bias_3,Citation bias_6,-0.07390276532567001,NA
+Citation bias,Citation bias_3,Citation bias_7,0.03886744098864244,NA
+Citation bias,Citation bias_3,Citation bias_8,0.2384321512641137,NA
+Citation bias,Citation bias_3,Citation bias_9,-0.0188753652735171,NA
+Citation bias,Citation bias_3,Citation bias_10,0.1170645395444931,NA
+Citation bias,Citation bias_3,Citation bias_11,0.07617563882205734,NA
+Citation bias,Citation bias_4,Citation bias_5,0.38000175275555675,NA
+Citation bias,Citation bias_4,Citation bias_6,-0.053420287607358945,NA
+Citation bias,Citation bias_4,Citation bias_7,-0.05873818658721261,NA
+Citation bias,Citation bias_4,Citation bias_8,0.15269032433228982,NA
+Citation bias,Citation bias_4,Citation bias_9,0.0066578607732455,NA
+Citation bias,Citation bias_4,Citation bias_10,-0.07192006024654343,NA
+Citation bias,Citation bias_4,Citation bias_11,-0.05571667865163769,NA
+Citation bias,Citation bias_5,Citation bias_6,0.06264284215612646,NA
+Citation bias,Citation bias_5,Citation bias_7,0.036944222584062214,NA
+Citation bias,Citation bias_5,Citation bias_8,0.2094737182897405,NA
+Citation bias,Citation bias_5,Citation bias_9,-0.002745286177130106,NA
+Citation bias,Citation bias_5,Citation bias_10,0.02842815132057191,NA
+Citation bias,Citation bias_5,Citation bias_11,0.06626909377989491,NA
+Citation bias,Citation bias_6,Citation bias_7,0.09628948402991086,NA
+Citation bias,Citation bias_6,Citation bias_8,-0.08721195885948124,NA
+Citation bias,Citation bias_6,Citation bias_9,-0.009459317446978486,NA
+Citation bias,Citation bias_6,Citation bias_10,0.050893213645636044,NA
+Citation bias,Citation bias_6,Citation bias_11,-0.006510003889931754,NA
+Citation bias,Citation bias_7,Citation bias_8,0.0034595887552685846,NA
+Citation bias,Citation bias_7,Citation bias_9,0.016857864063875676,NA
+Citation bias,Citation bias_7,Citation bias_10,0.26943647730845877,NA
+Citation bias,Citation bias_7,Citation bias_11,0.3106933876105729,NA
+Citation bias,Citation bias_8,Citation bias_9,0.0030345435053926533,NA
+Citation bias,Citation bias_8,Citation bias_10,0.08943781645998279,NA
+Citation bias,Citation bias_8,Citation bias_11,0.13566317337161068,NA
+Citation bias,Citation bias_9,Citation bias_10,0.13230500034862142,NA
+Citation bias,Citation bias_9,Citation bias_11,0.09553766668514631,NA
+Citation bias,Citation bias_10,Citation bias_11,0.5984352032436416,NA
+Citizen Science,Citizen Science_1,Citizen Science_2,0.5135289805955123,NA
+Code review,Code review_1,Code review_2,0.4738573137657755,NA
+Code review,Code review_1,Code review_3,0.5617236377419315,NA
+Code review,Code review_2,Code review_3,0.4176410722749075,NA
+Codebook,Codebook_1,Codebook_2,0.45727963006523786,NA
+Codebook,Codebook_1,Codebook_3,0.12668327286195663,NA
+Codebook,Codebook_1,Codebook_4,0.36346766823158566,NA
+Codebook,Codebook_2,Codebook_3,0.2557207750794946,NA
+Codebook,Codebook_2,Codebook_4,0.2541449211605921,NA
+Codebook,Codebook_3,Codebook_4,0.15591632911644931,NA
+Communality,Communality_1,Communality_2,0.4207019999076446,NA
+Communality,Communality_1,Communality_3,0.44986848176872885,NA
+Communality,Communality_1,Communality_4,0.17701885180298482,NA
+Communality,Communality_2,Communality_3,0.705643346503412,NA
+Communality,Communality_2,Communality_4,0.013734116196219672,NA
+Communality,Communality_3,Communality_4,0.10603522563245701,NA
+Community Projects,Community Projects_1,Community Projects_2,0.4589503225730288,NA
+Compendium,Compendium_1,Compendium_2,0.14263280929600877,NA
+Compendium,Compendium_1,Compendium_3,0.17194415990749307,NA
+Compendium,Compendium_2,Compendium_3,0.13486675144208446,NA
+Computational reproducibility,Computational reproducibility_1,Computational reproducibility_2,-0.035434249746624374,NA
+Conceptual replication,Conceptual replication_1,Conceptual replication_2,0.3434550874596462,NA
+Conceptual replication,Conceptual replication_1,Conceptual replication_3,0.38148824225126027,NA
+Conceptual replication,Conceptual replication_2,Conceptual replication_3,0.410748488344405,NA
+Confirmation bias,Confirmation bias_1,Confirmation bias_2,0.6229661946992717,NA
+Confirmatory analyses,Confirmatory analyses_1,Confirmatory analyses_2,-0.017900675641467675,NA
+Conflict of interest,Conflict of interest_1,Conflict of interest_2,0.40426664415590247,NA
+Conflict of interest,Conflict of interest_1,Conflict of interest_3,0.4228451296105017,NA
+Conflict of interest,Conflict of interest_2,Conflict of interest_3,0.25203292186876797,NA
+Constraints on Generality (COG),Constraints on Generality (COG)_1,Constraints on Generality (COG)_3,0.05039131192634176,NA
+Construct validity,Construct validity_1,Construct validity_2,0.3102554503233922,NA
+Construct validity,Construct validity_1,Construct validity_3,0.3514987157169921,NA
+Construct validity,Construct validity_2,Construct validity_3,0.743834438830782,NA
+Content validity,Content validity_1,Content validity_2,0.14881650153809253,NA
+Content validity,Content validity_1,Content validity_3,-0.03227134452307573,NA
+Content validity,Content validity_1,Content validity_4,0.6554732128946688,NA
+Content validity,Content validity_1,Content validity_5,0.14707603044392628,NA
+Content validity,Content validity_2,Content validity_3,0.290614686969344,NA
+Content validity,Content validity_2,Content validity_4,0.19101881417373118,NA
+Content validity,Content validity_2,Content validity_5,0.20520322914316919,NA
+Content validity,Content validity_3,Content validity_4,-0.044313170411356205,NA
+Content validity,Content validity_3,Content validity_5,0.06705237498663144,NA
+Content validity,Content validity_4,Content validity_5,0.2139968487485351,NA
+Contribution,Contribution_2,Contribution_3,0.40710925647487395,NA
+Contribution,Contribution_2,Contribution_4,0.15911297485644488,NA
+Contribution,Contribution_2,Contribution_5,0.10176265313699928,NA
+Contribution,Contribution_3,Contribution_4,0.18179255613759718,NA
+Contribution,Contribution_3,Contribution_5,0.19097064651390475,NA
+Contribution,Contribution_4,Contribution_5,0.3258038312628771,NA
+Corrigendum,Corrigendum_1,Corrigendum_2,0.45849442007316543,NA
+Corrigendum,Corrigendum_1,Corrigendum_3,0.4280570158019696,NA
+Corrigendum,Corrigendum_2,Corrigendum_3,0.6228070355299905,NA
+Credibility revolution,Credibility revolution_1,Credibility revolution_2,0.1513890704869195,NA
+Criterion validity,Criterion validity_1,Criterion validity_2,0.09531119529927924,NA
+Crowdsourced Research,Crowdsourced Research_1,Crowdsourced Research_2,0.1818944809604927,NA
+Cultural taxation,Cultural taxation_1,Cultural taxation_2,0.07700497670093927,NA
+Cumulative science,Cumulative science_1,Cumulative science_2,0.04577213586702596,NA
+Data sharing,Data sharing_1,Data sharing_2,0.21674633841146626,NA
+Data sharing,Data sharing_1,Data sharing_3,0.17418541911985247,NA
+Data sharing,Data sharing_2,Data sharing_3,0.5374659042028948,NA
+Demarcation criterion,Demarcation criterion_1,Demarcation criterion_2,0.24016654692771522,NA
+Demarcation criterion,Demarcation criterion_1,Demarcation criterion_3,-0.014153806183129464,NA
+Demarcation criterion,Demarcation criterion_2,Demarcation criterion_3,0.42795733324544216,NA
+Direct replication,Direct replication_1,Direct replication_2,-0.025452444926260167,NA
+Diversity,Diversity_1,Diversity_2,0.3668542166014212,NA
+Diversity,Diversity_1,Diversity_3,0.41894259714987864,NA
+Diversity,Diversity_1,Diversity_4,0.1820584534934201,NA
+Diversity,Diversity_2,Diversity_3,0.4004265952002038,NA
+Diversity,Diversity_2,Diversity_4,0.12358223390761416,NA
+Diversity,Diversity_3,Diversity_4,0.10531854562177807,NA
+Economic and societal impact,Economic and societal impact_1,Economic and societal impact_2,0.03049414777145516,NA
+Economic and societal impact,Economic and societal impact_1,Economic and societal impact_3,0.27467905462120273,NA
+Economic and societal impact,Economic and societal impact_2,Economic and societal impact_3,0.4449400718281071,NA
+Embargo Period,Embargo Period_1,Embargo Period_2,0.6155686476765052,NA
+Epistemic uncertainty,Epistemic uncertainty_1,Epistemic uncertainty_2,0.47656079485407515,NA
+Epistemic uncertainty,Epistemic uncertainty_1,Epistemic uncertainty_3,0.38043370917319713,NA
+Epistemic uncertainty,Epistemic uncertainty_2,Epistemic uncertainty_3,0.6491617292759313,NA
+Epistemology,Epistemology_1,Epistemology_2,0.5637318835949319,NA
+Epistemology,Epistemology_1,Epistemology_3,0.32201430923628926,NA
+Epistemology,Epistemology_2,Epistemology_3,0.427793829825789,NA
+Equity,Equity_1,Equity_2,0.426901400013466,NA
+Equity,Equity_1,Equity_3,0.41124354736475016,NA
+Equity,Equity_2,Equity_3,0.3850490590536064,NA
+Equivalence Testing,Equivalence Testing_1,Equivalence Testing_2,0.36806987840840727,NA
+Error detection,Error detection_1,Error detection_2,0.18851918131398113,NA
+Evidence Synthesis,Evidence Synthesis_1,Evidence Synthesis_2,-0.04793806321823901,NA
+Exploratory data analysis,Exploratory data analysis_1,Exploratory data analysis_2,0.4974743791231093,NA
+External Validity,External Validity_1,External Validity_2,-0.03695443527660881,NA
+External Validity,External Validity_1,External Validity_3,-0.015950713076041158,NA
+External Validity,External Validity_1,External Validity_4,0.23668519899610865,NA
+External Validity,External Validity_1,External Validity_5,0.1188161530773563,NA
+External Validity,External Validity_2,External Validity_3,0.290614686969344,NA
+External Validity,External Validity_2,External Validity_4,0.19101881417373118,NA
+External Validity,External Validity_2,External Validity_5,0.20520322914316919,NA
+External Validity,External Validity_3,External Validity_4,-0.044313170411356205,NA
+External Validity,External Validity_3,External Validity_5,0.06705237498663144,NA
+External Validity,External Validity_4,External Validity_5,0.2139968487485351,NA
+FAIR principles,FAIR principles_1,FAIR principles_2,0.4834132654511548,NA
+FORRT,FORRT_1,FORRT_2,0.12815662087770013,NA
+Face validity,Face validity_1,Face validity_2,0.22561674296844464,NA
+Face validity,Face validity_1,Face validity_3,0.2895472297904881,NA
+Face validity,Face validity_2,Face validity_3,0.743834438830782,NA
+Feminist psychology,Feminist psychology_1,Feminist psychology_2,0.07734509728031597,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_2,0.12630586848734235,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_3,0.06893507289556816,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_4,0.07617545306129211,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_5,0.02808745427179729,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_6,0.10488018656413253,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_7,-0.00773309164767889,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_8,-0.03234391249986649,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_9,0.14809857672926585,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_10,0.014227722903685593,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_1,Free Our Knowledge Platform_11,0.15435949496746565,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_2,Free Our Knowledge Platform_3,0.04935572053808185,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_2,Free Our Knowledge Platform_4,0.43853760376320483,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_2,Free Our Knowledge Platform_5,0.4320639193091179,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_2,Free Our Knowledge Platform_6,0.5316891430892277,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_2,Free Our Knowledge Platform_7,0.37443731672179154,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_2,Free Our Knowledge Platform_8,0.36238698439666306,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_2,Free Our Knowledge Platform_9,0.22248812244082802,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_2,Free Our Knowledge Platform_10,0.2797822180408879,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_2,Free Our Knowledge Platform_11,0.3298026227881035,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_3,Free Our Knowledge Platform_4,0.04902058818826461,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_3,Free Our Knowledge Platform_5,0.0958758592891828,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_3,Free Our Knowledge Platform_6,0.0848287828529119,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_3,Free Our Knowledge Platform_7,0.19932586062814672,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_3,Free Our Knowledge Platform_8,0.13197838908117662,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_3,Free Our Knowledge Platform_9,0.059661607643831334,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_3,Free Our Knowledge Platform_10,0.10175746422317697,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_3,Free Our Knowledge Platform_11,0.12484659566284546,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_4,Free Our Knowledge Platform_5,0.7311069135347141,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_4,Free Our Knowledge Platform_6,0.4739297555128144,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_4,Free Our Knowledge Platform_7,0.3959297104929117,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_4,Free Our Knowledge Platform_8,0.09797255393485814,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_4,Free Our Knowledge Platform_9,0.05810840831761832,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_4,Free Our Knowledge Platform_10,0.22647767810086802,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_4,Free Our Knowledge Platform_11,0.3056674481899849,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_5,Free Our Knowledge Platform_6,0.5762277551604923,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_5,Free Our Knowledge Platform_7,0.4380894002704699,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_5,Free Our Knowledge Platform_8,0.15400521050722557,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_5,Free Our Knowledge Platform_9,0.13731750060976033,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_5,Free Our Knowledge Platform_10,0.3219115339037556,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_5,Free Our Knowledge Platform_11,0.288956809572035,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_6,Free Our Knowledge Platform_7,0.4331101263045411,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_6,Free Our Knowledge Platform_8,0.27393706658604305,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_6,Free Our Knowledge Platform_9,0.20453945609560112,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_6,Free Our Knowledge Platform_10,0.3432774572701255,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_6,Free Our Knowledge Platform_11,0.38029460082195693,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_7,Free Our Knowledge Platform_8,0.24746470990475733,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_7,Free Our Knowledge Platform_9,0.23354823012708226,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_7,Free Our Knowledge Platform_10,0.4427917234848318,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_7,Free Our Knowledge Platform_11,0.2726612762504225,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_8,Free Our Knowledge Platform_9,0.25337909653564405,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_8,Free Our Knowledge Platform_10,0.2109660332546312,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_8,Free Our Knowledge Platform_11,0.3865678975325715,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_9,Free Our Knowledge Platform_10,0.12710109773502737,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_9,Free Our Knowledge Platform_11,0.31941499537815093,NA
+Free Our Knowledge Platform,Free Our Knowledge Platform_10,Free Our Knowledge Platform_11,0.33385883089339025,NA
+Gaming (the system),Gaming (the system)_1,Gaming (the system)_2,0.18708688156317527,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_2,0.06782278525801638,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_3,-0.001938360840908033,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_4,0.006166480034667717,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_5,0.04763854243529931,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_6,0.03360097943494055,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_7,-0.008509780013797357,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_8,-0.0015990236459489523,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_9,0.030773948255317266,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_10,0.0658134404617014,NA
+Garden of forking paths,Garden of forking paths_1,Garden of forking paths_11,0.05170831780696335,NA
+Garden of forking paths,Garden of forking paths_2,Garden of forking paths_3,0.16493246401254466,NA
+Garden of forking paths,Garden of forking paths_2,Garden of forking paths_4,0.15151868507016955,NA
+Garden of forking paths,Garden of forking paths_2,Garden of forking paths_5,0.29825277127749583,NA
+Garden of forking paths,Garden of forking paths_2,Garden of forking paths_6,-0.0324194062663445,NA
+Garden of forking paths,Garden of forking paths_2,Garden of forking paths_7,0.02963440534996223,NA
+Garden of forking paths,Garden of forking paths_2,Garden of forking paths_8,0.0982816387296355,NA
+Garden of forking paths,Garden of forking paths_2,Garden of forking paths_9,0.5277242672279547,NA
+Garden of forking paths,Garden of forking paths_2,Garden of forking paths_10,-0.012500793383452603,NA
+Garden of forking paths,Garden of forking paths_2,Garden of forking paths_11,0.13220630657147187,NA
+Garden of forking paths,Garden of forking paths_3,Garden of forking paths_4,0.17941339221778527,NA
+Garden of forking paths,Garden of forking paths_3,Garden of forking paths_5,0.1101477756596969,NA
+Garden of forking paths,Garden of forking paths_3,Garden of forking paths_6,0.04265385197301422,NA
+Garden of forking paths,Garden of forking paths_3,Garden of forking paths_7,0.10400035682984182,NA
+Garden of forking paths,Garden of forking paths_3,Garden of forking paths_8,0.11855743034561841,NA
+Garden of forking paths,Garden of forking paths_3,Garden of forking paths_9,0.07840182159476808,NA
+Garden of forking paths,Garden of forking paths_3,Garden of forking paths_10,0.10831074779317491,NA
+Garden of forking paths,Garden of forking paths_3,Garden of forking paths_11,0.13344689220485909,NA
+Garden of forking paths,Garden of forking paths_4,Garden of forking paths_5,0.32661291326020553,NA
+Garden of forking paths,Garden of forking paths_4,Garden of forking paths_6,0.046764507735737114,NA
+Garden of forking paths,Garden of forking paths_4,Garden of forking paths_7,0.07665278819771461,NA
+Garden of forking paths,Garden of forking paths_4,Garden of forking paths_8,0.006504477483005825,NA
+Garden of forking paths,Garden of forking paths_4,Garden of forking paths_9,0.1011538458748304,NA
+Garden of forking paths,Garden of forking paths_4,Garden of forking paths_10,0.04255937249329854,NA
+Garden of forking paths,Garden of forking paths_4,Garden of forking paths_11,0.09025630290928181,NA
+Garden of forking paths,Garden of forking paths_5,Garden of forking paths_6,-0.04546135710677245,NA
+Garden of forking paths,Garden of forking paths_5,Garden of forking paths_7,0.008073695112680534,NA
+Garden of forking paths,Garden of forking paths_5,Garden of forking paths_8,-0.012973055481948197,NA
+Garden of forking paths,Garden of forking paths_5,Garden of forking paths_9,0.3328488488496769,NA
+Garden of forking paths,Garden of forking paths_5,Garden of forking paths_10,-0.026316631482300422,NA
+Garden of forking paths,Garden of forking paths_5,Garden of forking paths_11,-0.009138575259606116,NA
+Garden of forking paths,Garden of forking paths_6,Garden of forking paths_7,0.11958755661741399,NA
+Garden of forking paths,Garden of forking paths_6,Garden of forking paths_8,0.03831000619883487,NA
+Garden of forking paths,Garden of forking paths_6,Garden of forking paths_9,-0.03470634318555888,NA
+Garden of forking paths,Garden of forking paths_6,Garden of forking paths_10,0.06213255098634375,NA
+Garden of forking paths,Garden of forking paths_6,Garden of forking paths_11,0.10421624602227995,NA
+Garden of forking paths,Garden of forking paths_7,Garden of forking paths_8,0.010061391496165648,NA
+Garden of forking paths,Garden of forking paths_7,Garden of forking paths_9,0.015108604781893955,NA
+Garden of forking paths,Garden of forking paths_7,Garden of forking paths_10,0.049960571485289346,NA
+Garden of forking paths,Garden of forking paths_7,Garden of forking paths_11,0.11911610760271281,NA
+Garden of forking paths,Garden of forking paths_8,Garden of forking paths_9,0.0084458085422397609,NA
+Garden of forking paths,Garden of forking paths_8,Garden of forking paths_10,0.12570337968383838,NA
+Garden of forking paths,Garden of forking paths_8,Garden of forking paths_11,0.1188862127883406,NA
+Garden of forking paths,Garden of forking paths_9,Garden of forking paths_10,-0.020651124903807907,NA
+Garden of forking paths,Garden of forking paths_9,Garden of forking paths_11,0.14621288700415339,NA
+Garden of forking paths,Garden of forking paths_10,Garden of forking paths_11,0.10919205492736174,NA
+Generalizability,Generalizability_1,Generalizability_2,0.4712312600275998,NA
+Git,Git_1,Git_2,0.07839932233730253,NA
+Git,Git_1,Git_4,-0.10022229138393803,NA
+Git,Git_1,Git_5,-0.012382822093018322,NA
+Git,Git_1,Git_6,0.3611491170530317,NA
+Git,Git_2,Git_4,0.19285263143553563,NA
+Git,Git_2,Git_5,0.016601003036409573,NA
+Git,Git_2,Git_6,-0.025362787511964302,NA
+Git,Git_4,Git_5,0.0580216541422948,NA
+Git,Git_4,Git_6,-0.021528903383020895,NA
+Git,Git_5,Git_6,0.14353686350561234,NA
+Goodhart’s Law,Goodhart’s Law_1,Goodhart’s Law_2,0.5610028172935152,NA
+H-index,H-index_1,H-index_2,0.6089690760303804,NA
+HARKing,HARKing_1,HARKing_2,0.15238351890374094,NA
+Hackathon,Hackathon_1,Hackathon_2,0.7470138742143879,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_2,0.04370622868403632,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_3,0.0822962384517196,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_4,0.21826147159950943,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_5,0.23342759207894223,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_6,0.13636212860181737,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_7,0.005362678457122735,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_8,0.1978432664415927,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_9,0.10193168978202473,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_10,0.04371379146784728,NA
+Hidden Moderators,Hidden Moderators_1,Hidden Moderators_11,-0.0034910159709948037,NA
+Hidden Moderators,Hidden Moderators_2,Hidden Moderators_3,0.2117002569277418,NA
+Hidden Moderators,Hidden Moderators_2,Hidden Moderators_4,0.608085703619273,NA
+Hidden Moderators,Hidden Moderators_2,Hidden Moderators_5,0.3741420800175755,NA
+Hidden Moderators,Hidden Moderators_2,Hidden Moderators_6,0.20127546907265773,NA
+Hidden Moderators,Hidden Moderators_2,Hidden Moderators_7,0.25138391120789666,NA
+Hidden Moderators,Hidden Moderators_2,Hidden Moderators_8,0.17234721162392422,NA
+Hidden Moderators,Hidden Moderators_2,Hidden Moderators_9,0.11059804946737241,NA
+Hidden Moderators,Hidden Moderators_2,Hidden Moderators_10,0.20557786032445383,NA
+Hidden Moderators,Hidden Moderators_2,Hidden Moderators_11,-0.07081476892613368,NA
+Hidden Moderators,Hidden Moderators_3,Hidden Moderators_4,0.18787522895762226,NA
+Hidden Moderators,Hidden Moderators_3,Hidden Moderators_5,0.19946076414399144,NA
+Hidden Moderators,Hidden Moderators_3,Hidden Moderators_6,0.30197317877030455,NA
+Hidden Moderators,Hidden Moderators_3,Hidden Moderators_7,0.07647758853056047,NA
+Hidden Moderators,Hidden Moderators_3,Hidden Moderators_8,0.2527018191406408,NA
+Hidden Moderators,Hidden Moderators_3,Hidden Moderators_9,0.04538055853558009,NA
+Hidden Moderators,Hidden Moderators_3,Hidden Moderators_10,0.11010617945602162,NA
+Hidden Moderators,Hidden Moderators_3,Hidden Moderators_11,0.050522417465156066,NA
+Hidden Moderators,Hidden Moderators_4,Hidden Moderators_5,0.5929312549864103,NA
+Hidden Moderators,Hidden Moderators_4,Hidden Moderators_6,0.3263282259386956,NA
+Hidden Moderators,Hidden Moderators_4,Hidden Moderators_7,0.2938241077516652,NA
+Hidden Moderators,Hidden Moderators_4,Hidden Moderators_8,0.2715124286524376,NA
+Hidden Moderators,Hidden Moderators_4,Hidden Moderators_9,0.1559763840932359,NA
+Hidden Moderators,Hidden Moderators_4,Hidden Moderators_10,0.17403635982331916,NA
+Hidden Moderators,Hidden Moderators_4,Hidden Moderators_11,-0.0073250408192230745,NA
+Hidden Moderators,Hidden Moderators_5,Hidden Moderators_6,0.39793255100029984,NA
+Hidden Moderators,Hidden Moderators_5,Hidden Moderators_7,0.15638432772550742,NA
+Hidden Moderators,Hidden Moderators_5,Hidden Moderators_8,0.49306278598780234,NA
+Hidden Moderators,Hidden Moderators_5,Hidden Moderators_9,0.26414095243934904,NA
+Hidden Moderators,Hidden Moderators_5,Hidden Moderators_10,0.2376528417125996,NA
+Hidden Moderators,Hidden Moderators_5,Hidden Moderators_11,-0.036565532197652864,NA
+Hidden Moderators,Hidden Moderators_6,Hidden Moderators_7,0.09385153226466415,NA
+Hidden Moderators,Hidden Moderators_6,Hidden Moderators_8,0.3535452805708156,NA
+Hidden Moderators,Hidden Moderators_6,Hidden Moderators_9,0.19761038333223274,NA
+Hidden Moderators,Hidden Moderators_6,Hidden Moderators_10,0.20231454842069146,NA
+Hidden Moderators,Hidden Moderators_6,Hidden Moderators_11,-0.03040937508057351,NA
+Hidden Moderators,Hidden Moderators_7,Hidden Moderators_8,0.11135674665462662,NA
+Hidden Moderators,Hidden Moderators_7,Hidden Moderators_9,0.14650940433084292,NA
+Hidden Moderators,Hidden Moderators_7,Hidden Moderators_10,0.0819424907790635,NA
+Hidden Moderators,Hidden Moderators_7,Hidden Moderators_11,0.13414772874156916,NA
+Hidden Moderators,Hidden Moderators_8,Hidden Moderators_9,0.38349018587818723,NA
+Hidden Moderators,Hidden Moderators_8,Hidden Moderators_10,0.14510079136969023,NA
+Hidden Moderators,Hidden Moderators_8,Hidden Moderators_11,0.03982015344247048,NA
+Hidden Moderators,Hidden Moderators_9,Hidden Moderators_10,0.04114864285226853,NA
+Hidden Moderators,Hidden Moderators_9,Hidden Moderators_11,0.15512276056422458,NA
+Hidden Moderators,Hidden Moderators_10,Hidden Moderators_11,-0.10382921864589244,NA
+Hypothesis,Hypothesis_1,Hypothesis_2,0.50224091077512,NA
+Hypothesis,Hypothesis_1,Hypothesis_3,0.3242695429843956,NA
+Hypothesis,Hypothesis_1,Hypothesis_4,0.23848912565761413,NA
+Hypothesis,Hypothesis_2,Hypothesis_3,0.3005580009688095,NA
+Hypothesis,Hypothesis_2,Hypothesis_4,0.057105953465271635,NA
+Hypothesis,Hypothesis_3,Hypothesis_4,0.3178897874440112,NA
+Ideological bias,Ideological bias_1,Ideological bias_2,0.12175003747127698,NA
+Incentive structure,Incentive structure_1,Incentive structure_2,0.4470213420982979,NA
+Inclusion,Inclusion_1,Inclusion_2,0.14952787178094173,NA
+Inclusion,Inclusion_1,Inclusion_3,0.20563132196030848,NA
+Inclusion,Inclusion_1,Inclusion_4,0.10552514370111189,NA
+Inclusion,Inclusion_1,Inclusion_5,0.015212582316238751,NA
+Inclusion,Inclusion_1,Inclusion_6,0.05173252512708752,NA
+Inclusion,Inclusion_1,Inclusion_7,0.150467430066707,NA
+Inclusion,Inclusion_1,Inclusion_8,0.06765224093094319,NA
+Inclusion,Inclusion_1,Inclusion_9,0.20508382840630382,NA
+Inclusion,Inclusion_2,Inclusion_3,0.8359477461135402,NA
+Inclusion,Inclusion_2,Inclusion_4,0.10380298053638494,NA
+Inclusion,Inclusion_2,Inclusion_5,-0.025139318346230677,NA
+Inclusion,Inclusion_2,Inclusion_6,0.17909187418676137,NA
+Inclusion,Inclusion_2,Inclusion_7,0.17317974363609778,NA
+Inclusion,Inclusion_2,Inclusion_8,0.08509582929118316,NA
+Inclusion,Inclusion_2,Inclusion_9,0.1720593337633897,NA
+Inclusion,Inclusion_3,Inclusion_4,0.1425879817982785,NA
+Inclusion,Inclusion_3,Inclusion_5,0.013247935517419372,NA
+Inclusion,Inclusion_3,Inclusion_6,0.16343005150352294,NA
+Inclusion,Inclusion_3,Inclusion_7,0.2153621549272061,NA
+Inclusion,Inclusion_3,Inclusion_8,0.059672599574112105,NA
+Inclusion,Inclusion_3,Inclusion_9,0.21047370267951646,NA
+Inclusion,Inclusion_4,Inclusion_5,0.10649873492940076,NA
+Inclusion,Inclusion_4,Inclusion_6,0.10410065586621675,NA
+Inclusion,Inclusion_4,Inclusion_7,0.07018114936831042,NA
+Inclusion,Inclusion_4,Inclusion_8,0.08643747732690776,NA
+Inclusion,Inclusion_4,Inclusion_9,0.17835146855040734,NA
+Inclusion,Inclusion_5,Inclusion_6,0.27030856548548626,NA
+Inclusion,Inclusion_5,Inclusion_7,0.14845826504543413,NA
+Inclusion,Inclusion_5,Inclusion_8,0.0032540570300484115,NA
+Inclusion,Inclusion_5,Inclusion_9,-0.05454163906412296,NA
+Inclusion,Inclusion_6,Inclusion_7,0.29386412921994165,NA
+Inclusion,Inclusion_6,Inclusion_8,-0.01653193793509615,NA
+Inclusion,Inclusion_6,Inclusion_9,7.910467300099456e-4,NA
+Inclusion,Inclusion_7,Inclusion_8,0.1158974308966557,NA
+Inclusion,Inclusion_7,Inclusion_9,0.07993447756358865,NA
+Inclusion,Inclusion_8,Inclusion_9,0.09017435489874039,NA
+Induction,Induction_1,Induction_2,0.21959814168069935,NA
+Induction,Induction_1,Induction_3,0.2174063965017323,NA
+Induction,Induction_1,Induction_4,0.09922094826872016,NA
+Induction,Induction_1,Induction_5,0.14804238821286522,NA
+Induction,Induction_2,Induction_3,0.5116584929655388,NA
+Induction,Induction_2,Induction_4,0.3459566128532822,NA
+Induction,Induction_2,Induction_5,0.1620159708824058,NA
+Induction,Induction_3,Induction_4,0.4329594381918502,NA
+Induction,Induction_3,Induction_5,0.2935875885734685,NA
+Induction,Induction_4,Induction_5,0.19503217606311946,NA
+Interaction Fallacy,Interaction Fallacy_1,Interaction Fallacy_2,0.06308638299782149,NA
+Interaction Fallacy,Interaction Fallacy_1,Interaction Fallacy_3,0.06214278887469682,NA
+Interaction Fallacy,Interaction Fallacy_1,Interaction Fallacy_4,0.14903652390434238,NA
+Interaction Fallacy,Interaction Fallacy_1,Interaction Fallacy_5,0.22181487720538062,NA
+Interaction Fallacy,Interaction Fallacy_2,Interaction Fallacy_3,0.29748488126533296,NA
+Interaction Fallacy,Interaction Fallacy_2,Interaction Fallacy_4,0.5386659755679599,NA
+Interaction Fallacy,Interaction Fallacy_2,Interaction Fallacy_5,0.1000597699784816,NA
+Interaction Fallacy,Interaction Fallacy_3,Interaction Fallacy_4,0.2977764049516107,NA
+Interaction Fallacy,Interaction Fallacy_3,Interaction Fallacy_5,0.06910749417960725,NA
+Interaction Fallacy,Interaction Fallacy_4,Interaction Fallacy_5,0.10642067913108832,NA
+Interlocking,Interlocking_1,Interlocking_2,0.1672942840576645,NA
+Internal Validity,Internal Validity_1,Internal Validity_2,0.059618217011849335,NA
+Internal Validity,Internal Validity_1,Internal Validity_3,0.06740658537283208,NA
+Internal Validity,Internal Validity_1,Internal Validity_4,0.25018449619238076,NA
+Internal Validity,Internal Validity_1,Internal Validity_5,0.211342908370724,NA
+Internal Validity,Internal Validity_2,Internal Validity_3,0.290614686969344,NA
+Internal Validity,Internal Validity_2,Internal Validity_4,0.19101881417373118,NA
+Internal Validity,Internal Validity_2,Internal Validity_5,0.20520322914316919,NA
+Internal Validity,Internal Validity_3,Internal Validity_4,-0.044313170411356205,NA
+Internal Validity,Internal Validity_3,Internal Validity_5,0.06705237498663144,NA
+Internal Validity,Internal Validity_4,Internal Validity_5,0.2139968487485351,NA
+Intersectionality,Intersectionality_1,Intersectionality_2,0.4001140957626481,NA
+Intersectionality,Intersectionality_1,Intersectionality_3,0.6721556790929651,NA
+Intersectionality,Intersectionality_2,Intersectionality_3,0.3259706238764311,NA
+JSON file,JSON file_1,JSON file_2,0.7279910099966979,NA
+JSON file,JSON file_1,JSON file_3,0.586083644834566,NA
+JSON file,JSON file_2,JSON file_3,0.4220469948839548,NA
+JabRef,JabRef_1,JabRef_4,-0.06136356217216296,NA
+Journal Impact Factor™,Journal Impact Factor™_1,Journal Impact Factor™_2,0.6942543118312645,NA
+Knowledge acquisition,Knowledge acquisition_1,Knowledge acquisition_2,0.35277575765686536,NA
+Likelihood Principle,Likelihood Principle_1,Likelihood Principle_2,-0.04309386058800223,NA
+Likelihood Principle,Likelihood Principle_1,Likelihood Principle_3,0.1977286131837158,NA
+Likelihood Principle,Likelihood Principle_2,Likelihood Principle_3,0.28359788223581933,NA
+Likelihood function,Likelihood function_1,Likelihood function_2,0.21771809560336863,NA
+Literature Review,Literature Review_1,Literature Review_2,0.3503736523620751,NA
+Manel,Manel_1,Manel_2,0.5380970338385902,NA
+Many Labs,Many Labs_1,Many Labs_2,0.1890683442192285,NA
+Many authors,Many authors_1,Many authors_2,0.2620524156299275,NA
+Massive Open Online Courses (MOOCs),Massive Open Online Courses (MOOCs)_1,Massive Open Online Courses (MOOCs)_2,0.41667913060441036,NA
+Matthew effect (in science),Matthew effect (in science)_1,Matthew effect (in science)_2,0.6620577552297835,NA
+Meta-analysis,Meta-analysis_1,Meta-analysis_2,0.5341074303790845,NA
+Meta-analysis,Meta-analysis_1,Meta-analysis_3,0.4355738196485061,NA
+Meta-analysis,Meta-analysis_1,Meta-analysis_4,0.21808318399935644,NA
+Meta-analysis,Meta-analysis_2,Meta-analysis_3,0.815955062502538,NA
+Meta-analysis,Meta-analysis_2,Meta-analysis_4,0.25459488320226153,NA
+Meta-analysis,Meta-analysis_3,Meta-analysis_4,0.31088535096862685,NA
+Meta-science or Meta-research,Meta-science or Meta-research_1,Meta-science or Meta-research_2,0.6743436546160793,NA
+Metadata,Metadata_1,Metadata_2,0.63130269681673,NA
+Metadata,Metadata_1,Metadata_3,0.45891080775802673,NA
+Metadata,Metadata_2,Metadata_3,0.2641522249707418,NA
+Multiplicity,Multiplicity_1,Multiplicity_2,0.06875395312951217,NA
+Multiplicity,Multiplicity_1,Multiplicity_3,0.1290338757186295,NA
+Multiplicity,Multiplicity_1,Multiplicity_4,0.10972524047925902,NA
+Multiplicity,Multiplicity_1,Multiplicity_5,0.11314316491523975,NA
+Multiplicity,Multiplicity_1,Multiplicity_6,0.0243136136785642,NA
+Multiplicity,Multiplicity_1,Multiplicity_7,0.1829849847373591,NA
+Multiplicity,Multiplicity_2,Multiplicity_3,-0.012783655391004753,NA
+Multiplicity,Multiplicity_2,Multiplicity_4,0.08666433317702682,NA
+Multiplicity,Multiplicity_2,Multiplicity_5,0.16287225536832708,NA
+Multiplicity,Multiplicity_2,Multiplicity_6,0.2048842254342893,NA
+Multiplicity,Multiplicity_2,Multiplicity_7,0.3130181446874587,NA
+Multiplicity,Multiplicity_3,Multiplicity_4,0.2376146860135713,NA
+Multiplicity,Multiplicity_3,Multiplicity_5,0.22340070105845253,NA
+Multiplicity,Multiplicity_3,Multiplicity_6,0.14013171790562617,NA
+Multiplicity,Multiplicity_3,Multiplicity_7,0.019160966066483886,NA
+Multiplicity,Multiplicity_4,Multiplicity_5,0.4391519573600294,NA
+Multiplicity,Multiplicity_4,Multiplicity_6,0.23484242777031503,NA
+Multiplicity,Multiplicity_4,Multiplicity_7,0.10043801520074247,NA
+Multiplicity,Multiplicity_5,Multiplicity_6,0.2586475968227059,NA
+Multiplicity,Multiplicity_5,Multiplicity_7,0.20178740821896435,NA
+Multiplicity,Multiplicity_6,Multiplicity_7,0.09000221289976527,NA
+Multiverse analysis,Multiverse analysis_1,Multiverse analysis_2,0.2572602251627053,NA
+Multiverse analysis,Multiverse analysis_1,Multiverse analysis_3,0.21945706845963395,NA
+Multiverse analysis,Multiverse analysis_1,Multiverse analysis_4,0.12252771902558543,NA
+Multiverse analysis,Multiverse analysis_2,Multiverse analysis_3,0.2469721539392281,NA
+Multiverse analysis,Multiverse analysis_2,Multiverse analysis_4,0.10343249936468593,NA
+Multiverse analysis,Multiverse analysis_3,Multiverse analysis_4,0.0919256996907653,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_2,0.08502019412520469,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_3,-0.036137981348637584,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_4,0.038286052669710746,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_5,0.03641806985693716,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_6,0.03666750629463637,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_7,0.03856868429568555,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_8,0.0799244172474079,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_9,0.030223817902734297,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_10,0.16707637071199116,NA
+Name Ambiguity Problem,Name Ambiguity Problem_1,Name Ambiguity Problem_11,0.05107006569587724,NA
+Name Ambiguity Problem,Name Ambiguity Problem_2,Name Ambiguity Problem_3,0.1544728725599467,NA
+Name Ambiguity Problem,Name Ambiguity Problem_2,Name Ambiguity Problem_4,0.44580731187695416,NA
+Name Ambiguity Problem,Name Ambiguity Problem_2,Name Ambiguity Problem_5,0.46600927356723004,NA
+Name Ambiguity Problem,Name Ambiguity Problem_2,Name Ambiguity Problem_6,0.13110058923528625,NA
+Name Ambiguity Problem,Name Ambiguity Problem_2,Name Ambiguity Problem_7,-0.020057689525497198,NA
+Name Ambiguity Problem,Name Ambiguity Problem_2,Name Ambiguity Problem_8,0.1262227667754278,NA
+Name Ambiguity Problem,Name Ambiguity Problem_2,Name Ambiguity Problem_9,0.26310374179161294,NA
+Name Ambiguity Problem,Name Ambiguity Problem_2,Name Ambiguity Problem_10,0.4905194908000092,NA
+Name Ambiguity Problem,Name Ambiguity Problem_2,Name Ambiguity Problem_11,0.15796312311676952,NA
+Name Ambiguity Problem,Name Ambiguity Problem_3,Name Ambiguity Problem_4,0.13551134022272762,NA
+Name Ambiguity Problem,Name Ambiguity Problem_3,Name Ambiguity Problem_5,0.43545226965450295,NA
+Name Ambiguity Problem,Name Ambiguity Problem_3,Name Ambiguity Problem_6,0.02685463729630433,NA
+Name Ambiguity Problem,Name Ambiguity Problem_3,Name Ambiguity Problem_7,0.11741501935284358,NA
+Name Ambiguity Problem,Name Ambiguity Problem_3,Name Ambiguity Problem_8,0.09423552644240166,NA
+Name Ambiguity Problem,Name Ambiguity Problem_3,Name Ambiguity Problem_9,0.1584473169900898,NA
+Name Ambiguity Problem,Name Ambiguity Problem_3,Name Ambiguity Problem_10,0.10221860860649964,NA
+Name Ambiguity Problem,Name Ambiguity Problem_3,Name Ambiguity Problem_11,0.0974424803506487,NA
+Name Ambiguity Problem,Name Ambiguity Problem_4,Name Ambiguity Problem_5,0.2518066071197105,NA
+Name Ambiguity Problem,Name Ambiguity Problem_4,Name Ambiguity Problem_6,0.10252159134669045,NA
+Name Ambiguity Problem,Name Ambiguity Problem_4,Name Ambiguity Problem_7,0.047967425052492366,NA
+Name Ambiguity Problem,Name Ambiguity Problem_4,Name Ambiguity Problem_8,0.23203243695211317,NA
+Name Ambiguity Problem,Name Ambiguity Problem_4,Name Ambiguity Problem_9,0.17701409101243437,NA
+Name Ambiguity Problem,Name Ambiguity Problem_4,Name Ambiguity Problem_10,0.23976768467427675,NA
+Name Ambiguity Problem,Name Ambiguity Problem_4,Name Ambiguity Problem_11,0.05205789206034151,NA
+Name Ambiguity Problem,Name Ambiguity Problem_5,Name Ambiguity Problem_6,0.10274415491850133,NA
+Name Ambiguity Problem,Name Ambiguity Problem_5,Name Ambiguity Problem_7,0.04659494099121296,NA
+Name Ambiguity Problem,Name Ambiguity Problem_5,Name Ambiguity Problem_8,0.0480178415512119,NA
+Name Ambiguity Problem,Name Ambiguity Problem_5,Name Ambiguity Problem_9,0.29294069972712833,NA
+Name Ambiguity Problem,Name Ambiguity Problem_5,Name Ambiguity Problem_10,0.27697437446741896,NA
+Name Ambiguity Problem,Name Ambiguity Problem_5,Name Ambiguity Problem_11,0.17261726869795704,NA
+Name Ambiguity Problem,Name Ambiguity Problem_6,Name Ambiguity Problem_7,0.3614953781081807,NA
+Name Ambiguity Problem,Name Ambiguity Problem_6,Name Ambiguity Problem_8,0.21800489187533056,NA
+Name Ambiguity Problem,Name Ambiguity Problem_6,Name Ambiguity Problem_9,-0.0117322645805654,NA
+Name Ambiguity Problem,Name Ambiguity Problem_6,Name Ambiguity Problem_10,0.13699800742488366,NA
+Name Ambiguity Problem,Name Ambiguity Problem_6,Name Ambiguity Problem_11,0.308989699014896,NA
+Name Ambiguity Problem,Name Ambiguity Problem_7,Name Ambiguity Problem_8,0.1717108995334908,NA
+Name Ambiguity Problem,Name Ambiguity Problem_7,Name Ambiguity Problem_9,0.0794926487755754,NA
+Name Ambiguity Problem,Name Ambiguity Problem_7,Name Ambiguity Problem_10,0.13537404428534686,NA
+Name Ambiguity Problem,Name Ambiguity Problem_7,Name Ambiguity Problem_11,0.1902526387522959,NA
+Name Ambiguity Problem,Name Ambiguity Problem_8,Name Ambiguity Problem_9,0.06256704969557919,NA
+Name Ambiguity Problem,Name Ambiguity Problem_8,Name Ambiguity Problem_10,0.03215208639252905,NA
+Name Ambiguity Problem,Name Ambiguity Problem_8,Name Ambiguity Problem_11,0.11692813340703898,NA
+Name Ambiguity Problem,Name Ambiguity Problem_9,Name Ambiguity Problem_10,0.07894374118421077,NA
+Name Ambiguity Problem,Name Ambiguity Problem_9,Name Ambiguity Problem_11,0.13126180701500792,NA
+Name Ambiguity Problem,Name Ambiguity Problem_10,Name Ambiguity Problem_11,0.21121260802579042,NA
+Objectivity,Objectivity_1,Objectivity_2,0.3879681026661158,NA
+Objectivity,Objectivity_1,Objectivity_3,0.14190520353887545,NA
+Objectivity,Objectivity_2,Objectivity_3,0.1567729087327942,NA
+Ontology (Artificial Intelligence),Ontology (Artificial Intelligence)_1,Ontology (Artificial Intelligence)_2,0.28477651831715034,NA
+Ontology (Artificial Intelligence),Ontology (Artificial Intelligence)_1,Ontology (Artificial Intelligence)_3,0.33110642564325365,NA
+Ontology (Artificial Intelligence),Ontology (Artificial Intelligence)_2,Ontology (Artificial Intelligence)_3,0.41294851668886795,NA
+Open Code,Open Code_1,Open Code_2,0.4478821997144805,NA
+Open Code,Open Code_1,Open Code_3,0.3248422582885728,NA
+Open Code,Open Code_1,Open Code_4,0.34101080765871145,NA
+Open Code,Open Code_2,Open Code_3,0.25508488825359077,NA
+Open Code,Open Code_2,Open Code_4,0.7971888721807681,NA
+Open Code,Open Code_3,Open Code_4,0.23600329946319096,NA
+Open Data,Open Data_1,Open Data_2,0.3323339726802226,NA
+Open Data,Open Data_1,Open Data_3,0.22575460772088476,NA
+Open Data,Open Data_2,Open Data_3,0.418098865822143,NA
+Open Licenses,Open Licenses_1,Open Licenses_2,0.12196118280780206,NA
+Open Licenses,Open Licenses_1,Open Licenses_3,0.029810953010207586,NA
+Open Licenses,Open Licenses_1,Open Licenses_4,0.15958848752898558,NA
+Open Licenses,Open Licenses_1,Open Licenses_5,0.1433313963866144,NA
+Open Licenses,Open Licenses_1,Open Licenses_6,0.06278658771369698,NA
+Open Licenses,Open Licenses_1,Open Licenses_7,0.1063954301130534,NA
+Open Licenses,Open Licenses_1,Open Licenses_8,0.07676613135818253,NA
+Open Licenses,Open Licenses_1,Open Licenses_9,-0.08110724968936144,NA
+Open Licenses,Open Licenses_1,Open Licenses_10,0.004023226660784608,NA
+Open Licenses,Open Licenses_1,Open Licenses_11,0.009751096515162263,NA
+Open Licenses,Open Licenses_2,Open Licenses_3,-1.8161997930022622e-4,NA
+Open Licenses,Open Licenses_2,Open Licenses_4,0.268379278509452,NA
+Open Licenses,Open Licenses_2,Open Licenses_5,0.3523509339570033,NA
+Open Licenses,Open Licenses_2,Open Licenses_6,0.12048083962787874,NA
+Open Licenses,Open Licenses_2,Open Licenses_7,0.053914747211299796,NA
+Open Licenses,Open Licenses_2,Open Licenses_8,0.17128573201200034,NA
+Open Licenses,Open Licenses_2,Open Licenses_9,0.06206514218661012,NA
+Open Licenses,Open Licenses_2,Open Licenses_10,0.06314425827977778,NA
+Open Licenses,Open Licenses_2,Open Licenses_11,0.019623945098981327,NA
+Open Licenses,Open Licenses_3,Open Licenses_4,0.12413301275927195,NA
+Open Licenses,Open Licenses_3,Open Licenses_5,0.15702318027557155,NA
+Open Licenses,Open Licenses_3,Open Licenses_6,0.18455558553478618,NA
+Open Licenses,Open Licenses_3,Open Licenses_7,-0.030684404736075033,NA
+Open Licenses,Open Licenses_3,Open Licenses_8,0.05057299654672515,NA
+Open Licenses,Open Licenses_3,Open Licenses_9,0.19424877682628208,NA
+Open Licenses,Open Licenses_3,Open Licenses_10,0.31865417057183126,NA
+Open Licenses,Open Licenses_3,Open Licenses_11,0.5141366359494279,NA
+Open Licenses,Open Licenses_4,Open Licenses_5,0.2252159295176109,NA
+Open Licenses,Open Licenses_4,Open Licenses_6,0.06133386513656276,NA
+Open Licenses,Open Licenses_4,Open Licenses_7,0.10659610429338985,NA
+Open Licenses,Open Licenses_4,Open Licenses_8,0.007724781027506721,NA
+Open Licenses,Open Licenses_4,Open Licenses_9,0.15248201457529204,NA
+Open Licenses,Open Licenses_4,Open Licenses_10,0.08297746127424399,NA
+Open Licenses,Open Licenses_4,Open Licenses_11,0.16321434647398936,NA
+Open Licenses,Open Licenses_5,Open Licenses_6,0.12350863999850867,NA
+Open Licenses,Open Licenses_5,Open Licenses_7,0.31571483743267903,NA
+Open Licenses,Open Licenses_5,Open Licenses_8,0.07557792328059279,NA
+Open Licenses,Open Licenses_5,Open Licenses_9,0.12425888284730786,NA
+Open Licenses,Open Licenses_5,Open Licenses_10,0.14977955774762472,NA
+Open Licenses,Open Licenses_5,Open Licenses_11,0.09572696364972325,NA
+Open Licenses,Open Licenses_6,Open Licenses_7,-0.012743708523933391,NA
+Open Licenses,Open Licenses_6,Open Licenses_8,0.02324299945385415,NA
+Open Licenses,Open Licenses_6,Open Licenses_9,0.03270232955621226,NA
+Open Licenses,Open Licenses_6,Open Licenses_10,0.1499154638461304,NA
+Open Licenses,Open Licenses_6,Open Licenses_11,0.12179084643769804,NA
+Open Licenses,Open Licenses_7,Open Licenses_8,0.053170495658245526,NA
+Open Licenses,Open Licenses_7,Open Licenses_9,0.12330803625099383,NA
+Open Licenses,Open Licenses_7,Open Licenses_10,0.04042430417706954,NA
+Open Licenses,Open Licenses_7,Open Licenses_11,0.005995485153499821,NA
+Open Licenses,Open Licenses_8,Open Licenses_9,-0.062201783725778725,NA
+Open Licenses,Open Licenses_8,Open Licenses_10,-0.0442586555859159,NA
+Open Licenses,Open Licenses_8,Open Licenses_11,-0.05586999555308665,NA
+Open Licenses,Open Licenses_9,Open Licenses_10,0.6860441132649934,NA
+Open Licenses,Open Licenses_9,Open Licenses_11,0.1066252189300802,NA
+Open Licenses,Open Licenses_10,Open Licenses_11,0.18702132353655238,NA
+Open Material,Open Material_1,Open Material_2,0.4874917149993069,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_2,0.17558437416668274,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_3,0.22667982821088337,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_4,0.28379507791097613,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_5,0.184642187668201,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_6,0.14178916877992231,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_7,0.1987342739743111,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_8,0.3324670145047083,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_9,0.2493885815247229,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_10,0.13015655294962158,NA
+Open Peer Review,Open Peer Review_1,Open Peer Review_11,0.2032308988747019,NA
+Open Peer Review,Open Peer Review_2,Open Peer Review_3,0.11553040838899525,NA
+Open Peer Review,Open Peer Review_2,Open Peer Review_4,0.3916258072613766,NA
+Open Peer Review,Open Peer Review_2,Open Peer Review_5,0.13674787256704635,NA
+Open Peer Review,Open Peer Review_2,Open Peer Review_6,0.05563394884258527,NA
+Open Peer Review,Open Peer Review_2,Open Peer Review_7,0.13108434521719753,NA
+Open Peer Review,Open Peer Review_2,Open Peer Review_8,0.14149938877179985,NA
+Open Peer Review,Open Peer Review_2,Open Peer Review_9,0.15405271724237246,NA
+Open Peer Review,Open Peer Review_2,Open Peer Review_10,0.16534124348407914,NA
+Open Peer Review,Open Peer Review_2,Open Peer Review_11,0.1600779365091697,NA
+Open Peer Review,Open Peer Review_3,Open Peer Review_4,0.23052302179357134,NA
+Open Peer Review,Open Peer Review_3,Open Peer Review_5,0.02310990789390612,NA
+Open Peer Review,Open Peer Review_3,Open Peer Review_6,0.1388369300230974,NA
+Open Peer Review,Open Peer Review_3,Open Peer Review_7,0.6286309258891407,NA
+Open Peer Review,Open Peer Review_3,Open Peer Review_8,0.250116340674082,NA
+Open Peer Review,Open Peer Review_3,Open Peer Review_9,0.4945372614132031,NA
+Open Peer Review,Open Peer Review_3,Open Peer Review_10,0.1936509176876635,NA
+Open Peer Review,Open Peer Review_3,Open Peer Review_11,0.1232612024567797,NA
+Open Peer Review,Open Peer Review_4,Open Peer Review_5,0.16887711189839286,NA
+Open Peer Review,Open Peer Review_4,Open Peer Review_6,0.16613275016157053,NA
+Open Peer Review,Open Peer Review_4,Open Peer Review_7,0.17942197319382652,NA
+Open Peer Review,Open Peer Review_4,Open Peer Review_8,0.363908039291259,NA
+Open Peer Review,Open Peer Review_4,Open Peer Review_9,0.16416390550001758,NA
+Open Peer Review,Open Peer Review_4,Open Peer Review_10,0.15740365864177988,NA
+Open Peer Review,Open Peer Review_4,Open Peer Review_11,0.17307982097951521,NA
+Open Peer Review,Open Peer Review_5,Open Peer Review_6,0.07577012939773956,NA
+Open Peer Review,Open Peer Review_5,Open Peer Review_7,0.039796696377451805,NA
+Open Peer Review,Open Peer Review_5,Open Peer Review_8,0.07970167942426888,NA
+Open Peer Review,Open Peer Review_5,Open Peer Review_9,0.0292435786310097,NA
+Open Peer Review,Open Peer Review_5,Open Peer Review_10,0.111369123133965,NA
+Open Peer Review,Open Peer Review_5,Open Peer Review_11,0.2528487389992883,NA
+Open Peer Review,Open Peer Review_6,Open Peer Review_7,0.1941609983213382,NA
+Open Peer Review,Open Peer Review_6,Open Peer Review_8,0.04020948820202651,NA
+Open Peer Review,Open Peer Review_6,Open Peer Review_9,0.252032595554255,NA
+Open Peer Review,Open Peer Review_6,Open Peer Review_10,0.106034652435619,NA
+Open Peer Review,Open Peer Review_6,Open Peer Review_11,0.08470760232352845,NA
+Open Peer Review,Open Peer Review_7,Open Peer Review_8,0.19088894868392906,NA
+Open Peer Review,Open Peer Review_7,Open Peer Review_9,0.5809418186075251,NA
+Open Peer Review,Open Peer Review_7,Open Peer Review_10,0.1475346260079681,NA
+Open Peer Review,Open Peer Review_7,Open Peer Review_11,0.20016379817623003,NA
+Open Peer Review,Open Peer Review_8,Open Peer Review_9,0.2346568447173116,NA
+Open Peer Review,Open Peer Review_8,Open Peer Review_10,0.15166357327840202,NA
+Open Peer Review,Open Peer Review_8,Open Peer Review_11,0.0957597406120629,NA
+Open Peer Review,Open Peer Review_9,Open Peer Review_10,0.13481939434582776,NA
+Open Peer Review,Open Peer Review_9,Open Peer Review_11,0.09136882034223932,NA
+Open Peer Review,Open Peer Review_10,Open Peer Review_11,0.39937912250667523,NA
+Open Scholarship,Open Scholarship_1,Open Scholarship_2,0.156541299975616,NA
+Open Science,Open Science_1,Open Science_2,0.20029183629357195,NA
+Open Science Framework,Open Science Framework_1,Open Science Framework_3,0.15036375377812533,NA
+Open Source software,Open Source software_1,Open Source software_2,0.524029710879376,NA
+Open Source software,Open Source software_1,Open Source software_3,0.6055757719595452,NA
+Open Source software,Open Source software_1,Open Source software_4,0.26765826314158586,NA
+Open Source software,Open Source software_2,Open Source software_3,0.6201756627015413,NA
+Open Source software,Open Source software_2,Open Source software_4,0.19426376730186481,NA
+Open Source software,Open Source software_3,Open Source software_4,0.23356163184604867,NA
+Open access,Open access_1,Open access_2,0.5265978369295242,NA
+Open access,Open access_1,Open access_3,0.24614216114573617,NA
+Open access,Open access_2,Open access_3,0.2292809085169622,NA
+OpenNeuro,OpenNeuro_1,OpenNeuro_2,0.2335720892941262,NA
+Overlay Journal,Overlay Journal_1,Overlay Journal_2,-0.013539116993456257,NA
+P-curve,P-curve_1,P-curve_2,0.20599576666858102,NA
+P-curve,P-curve_1,P-curve_3,0.14414367200350972,NA
+P-curve,P-curve_1,P-curve_4,0.0589786198374268,NA
+P-curve,P-curve_1,P-curve_5,0.1338959415201062,NA
+P-curve,P-curve_1,P-curve_6,0.3143884155993485,NA
+P-curve,P-curve_1,P-curve_7,-0.06328774017067432,NA
+P-curve,P-curve_1,P-curve_8,-0.0024117960736776273,NA
+P-curve,P-curve_1,P-curve_9,0.13018866668543683,NA
+P-curve,P-curve_1,P-curve_10,-0.06028185370343539,NA
+P-curve,P-curve_1,P-curve_11,0.040913117006234186,NA
+P-curve,P-curve_2,P-curve_3,0.4679271598702316,NA
+P-curve,P-curve_2,P-curve_4,0.45171304927514544,NA
+P-curve,P-curve_2,P-curve_5,0.5542498623964623,NA
+P-curve,P-curve_2,P-curve_6,0.10586716241786577,NA
+P-curve,P-curve_2,P-curve_7,-0.06845985460677667,NA
+P-curve,P-curve_2,P-curve_8,0.04371477685868159,NA
+P-curve,P-curve_2,P-curve_9,0.23017941257062954,NA
+P-curve,P-curve_2,P-curve_10,0.11252514436821862,NA
+P-curve,P-curve_2,P-curve_11,0.2120954616806967,NA
+P-curve,P-curve_3,P-curve_4,0.5517431742480499,NA
+P-curve,P-curve_3,P-curve_5,0.2868645253695054,NA
+P-curve,P-curve_3,P-curve_6,0.0289048164346859,NA
+P-curve,P-curve_3,P-curve_7,-0.020296330735453748,NA
+P-curve,P-curve_3,P-curve_8,0.03207858789012641,NA
+P-curve,P-curve_3,P-curve_9,0.18926762834707941,NA
+P-curve,P-curve_3,P-curve_10,0.1186213973378223,NA
+P-curve,P-curve_3,P-curve_11,0.10706072232067691,NA
+P-curve,P-curve_4,P-curve_5,0.33412486184006224,NA
+P-curve,P-curve_4,P-curve_6,0.03373199427915706,NA
+P-curve,P-curve_4,P-curve_7,-0.024993940752291575,NA
+P-curve,P-curve_4,P-curve_8,0.037645820222733314,NA
+P-curve,P-curve_4,P-curve_9,0.21627654367289448,NA
+P-curve,P-curve_4,P-curve_10,0.034971625904699946,NA
+P-curve,P-curve_4,P-curve_11,0.17303263141083805,NA
+P-curve,P-curve_5,P-curve_6,0.038177011857192314,NA
+P-curve,P-curve_5,P-curve_7,-0.021581272391766486,NA
+P-curve,P-curve_5,P-curve_8,0.25701594490256,NA
+P-curve,P-curve_5,P-curve_9,0.27820825746118966,NA
+P-curve,P-curve_5,P-curve_10,0.11174442785613313,NA
+P-curve,P-curve_5,P-curve_11,0.2660152373519382,NA
+P-curve,P-curve_6,P-curve_7,-0.031951974635955935,NA
+P-curve,P-curve_6,P-curve_8,-0.06577497540910036,NA
+P-curve,P-curve_6,P-curve_9,0.02809753278443933,NA
+P-curve,P-curve_6,P-curve_10,0.020883988427707997,NA
+P-curve,P-curve_6,P-curve_11,-0.02458887799704657,NA
+P-curve,P-curve_7,P-curve_8,0.6824147422282401,NA
+P-curve,P-curve_7,P-curve_9,0.06901590277617961,NA
+P-curve,P-curve_7,P-curve_10,0.5421925208670829,NA
+P-curve,P-curve_7,P-curve_11,0.0910606941075539,NA
+P-curve,P-curve_8,P-curve_9,0.16797639743633497,NA
+P-curve,P-curve_8,P-curve_10,0.441612388045698,NA
+P-curve,P-curve_8,P-curve_11,0.11199079256298165,NA
+P-curve,P-curve_9,P-curve_10,-0.033077677201322646,NA
+P-curve,P-curve_9,P-curve_11,0.15206644822849383,NA
+P-curve,P-curve_10,P-curve_11,0.18667170283198192,NA
+PARKing,PARKing_1,PARKing_2,0.24180064807161356,NA
+PARKing,PARKing_1,PARKing_3,0.2609763238797755,NA
+PARKing,PARKing_2,PARKing_3,0.42661313486781216,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_2,0.037342668328305934,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_3,0.05044990157003351,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_4,-0.007017382434158801,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_5,0.029213043525950926,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_6,-0.00827833647700667,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_7,0.008950002703730229,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_8,-0.011625650636059035,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_9,0.04164511738517295,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_10,0.1157665454347581,NA
+PREPARE Guidelines,PREPARE Guidelines_1,PREPARE Guidelines_11,0.02379736880967539,NA
+PREPARE Guidelines,PREPARE Guidelines_2,PREPARE Guidelines_3,0.05631826144103846,NA
+PREPARE Guidelines,PREPARE Guidelines_2,PREPARE Guidelines_4,0.4026786653088911,NA
+PREPARE Guidelines,PREPARE Guidelines_2,PREPARE Guidelines_5,0.38413278794580163,NA
+PREPARE Guidelines,PREPARE Guidelines_2,PREPARE Guidelines_6,0.19708258590038913,NA
+PREPARE Guidelines,PREPARE Guidelines_2,PREPARE Guidelines_7,0.4101688000702623,NA
+PREPARE Guidelines,PREPARE Guidelines_2,PREPARE Guidelines_8,0.23841122894888903,NA
+PREPARE Guidelines,PREPARE Guidelines_2,PREPARE Guidelines_9,0.18383618780895078,NA
+PREPARE Guidelines,PREPARE Guidelines_2,PREPARE Guidelines_10,0.19409759549379624,NA
+PREPARE Guidelines,PREPARE Guidelines_2,PREPARE Guidelines_11,0.11605711974027162,NA
+PREPARE Guidelines,PREPARE Guidelines_3,PREPARE Guidelines_4,0.16373732616035455,NA
+PREPARE Guidelines,PREPARE Guidelines_3,PREPARE Guidelines_5,0.13194212507684305,NA
+PREPARE Guidelines,PREPARE Guidelines_3,PREPARE Guidelines_6,-0.042254320369191294,NA
+PREPARE Guidelines,PREPARE Guidelines_3,PREPARE Guidelines_7,0.14102910378229752,NA
+PREPARE Guidelines,PREPARE Guidelines_3,PREPARE Guidelines_8,0.08520136313592401,NA
+PREPARE Guidelines,PREPARE Guidelines_3,PREPARE Guidelines_9,0.26126890700697636,NA
+PREPARE Guidelines,PREPARE Guidelines_3,PREPARE Guidelines_10,0.0016274746756457783,NA
+PREPARE Guidelines,PREPARE Guidelines_3,PREPARE Guidelines_11,0.03617797297588893,NA
+PREPARE Guidelines,PREPARE Guidelines_4,PREPARE Guidelines_5,0.296983183942904,NA
+PREPARE Guidelines,PREPARE Guidelines_4,PREPARE Guidelines_6,0.34977922602753997,NA
+PREPARE Guidelines,PREPARE Guidelines_4,PREPARE Guidelines_7,0.30886256749692953,NA
+PREPARE Guidelines,PREPARE Guidelines_4,PREPARE Guidelines_8,0.33956198408748106,NA
+PREPARE Guidelines,PREPARE Guidelines_4,PREPARE Guidelines_9,0.14266094891046296,NA
+PREPARE Guidelines,PREPARE Guidelines_4,PREPARE Guidelines_10,0.011429175219753073,NA
+PREPARE Guidelines,PREPARE Guidelines_4,PREPARE Guidelines_11,0.09398167585335741,NA
+PREPARE Guidelines,PREPARE Guidelines_5,PREPARE Guidelines_6,0.2630142824073114,NA
+PREPARE Guidelines,PREPARE Guidelines_5,PREPARE Guidelines_7,0.45105666590041354,NA
+PREPARE Guidelines,PREPARE Guidelines_5,PREPARE Guidelines_8,0.4722973040366134,NA
+PREPARE Guidelines,PREPARE Guidelines_5,PREPARE Guidelines_9,0.3217217323127601,NA
+PREPARE Guidelines,PREPARE Guidelines_5,PREPARE Guidelines_10,-0.01281133657371916,NA
+PREPARE Guidelines,PREPARE Guidelines_5,PREPARE Guidelines_11,0.03183605753081328,NA
+PREPARE Guidelines,PREPARE Guidelines_6,PREPARE Guidelines_7,0.4318667457640573,NA
+PREPARE Guidelines,PREPARE Guidelines_6,PREPARE Guidelines_8,0.5022973525711211,NA
+PREPARE Guidelines,PREPARE Guidelines_6,PREPARE Guidelines_9,0.1937805215275827,NA
+PREPARE Guidelines,PREPARE Guidelines_6,PREPARE Guidelines_10,-0.08218432664102966,NA
+PREPARE Guidelines,PREPARE Guidelines_6,PREPARE Guidelines_11,-0.03886089701725055,NA
+PREPARE Guidelines,PREPARE Guidelines_7,PREPARE Guidelines_8,0.45114268787408257,NA
+PREPARE Guidelines,PREPARE Guidelines_7,PREPARE Guidelines_9,0.25509905189941956,NA
+PREPARE Guidelines,PREPARE Guidelines_7,PREPARE Guidelines_10,0.1013525959043018,NA
+PREPARE Guidelines,PREPARE Guidelines_7,PREPARE Guidelines_11,-0.0014507651602919378,NA
+PREPARE Guidelines,PREPARE Guidelines_8,PREPARE Guidelines_9,0.2684693615819408,NA
+PREPARE Guidelines,PREPARE Guidelines_8,PREPARE Guidelines_10,-0.06714460976703628,NA
+PREPARE Guidelines,PREPARE Guidelines_8,PREPARE Guidelines_11,-0.037354745898564676,NA
+PREPARE Guidelines,PREPARE Guidelines_9,PREPARE Guidelines_10,0.1621708671835705,NA
+PREPARE Guidelines,PREPARE Guidelines_9,PREPARE Guidelines_11,-0.02202163036045682,NA
+PREPARE Guidelines,PREPARE Guidelines_10,PREPARE Guidelines_11,0.010689726389272906,NA
+Paradata,Paradata_1,Paradata_2,0.3607489329498124,NA
+Participatory Research,Participatory Research_1,Participatory Research_2,0.6006921038699863,NA
+Paywall,Paywall_1,Paywall_2,0.5368670940050868,NA
+Paywall,Paywall_1,Paywall_3,0.40373787996495986,NA
+Paywall,Paywall_2,Paywall_3,0.5330058100826477,NA
+Plan S,Plan S_1,Plan S_2,0.023036623682076877,NA
+Plan S,Plan S_1,Plan S_3,0.1267862947869511,NA
+Plan S,Plan S_1,Plan S_4,0.013755518099802985,NA
+Plan S,Plan S_1,Plan S_5,-0.011179979402606809,NA
+Plan S,Plan S_1,Plan S_6,0.3339152405130536,NA
+Plan S,Plan S_1,Plan S_7,0.10528628459473584,NA
+Plan S,Plan S_1,Plan S_8,0.3438847264987228,NA
+Plan S,Plan S_1,Plan S_9,0.3048356263730873,NA
+Plan S,Plan S_1,Plan S_10,0.30682739986697394,NA
+Plan S,Plan S_2,Plan S_3,0.10886329232980498,NA
+Plan S,Plan S_2,Plan S_4,0.505072683457722,NA
+Plan S,Plan S_2,Plan S_5,0.041515463599195765,NA
+Plan S,Plan S_2,Plan S_6,-0.0502879378545088,NA
+Plan S,Plan S_2,Plan S_7,0.4229683532980808,NA
+Plan S,Plan S_2,Plan S_8,0.2550818031561156,NA
+Plan S,Plan S_2,Plan S_9,0.13644674515497718,NA
+Plan S,Plan S_2,Plan S_10,0.18486591812744743,NA
+Plan S,Plan S_3,Plan S_4,0.05300087048367668,NA
+Plan S,Plan S_3,Plan S_5,0.15155693430946818,NA
+Plan S,Plan S_3,Plan S_6,-0.01963138217564337,NA
+Plan S,Plan S_3,Plan S_7,0.06050231897508909,NA
+Plan S,Plan S_3,Plan S_8,0.3247478397731244,NA
+Plan S,Plan S_3,Plan S_9,0.4224684342810201,NA
+Plan S,Plan S_3,Plan S_10,0.3768738856381221,NA
+Plan S,Plan S_4,Plan S_5,0.017475089284765728,NA
+Plan S,Plan S_4,Plan S_6,-0.08317309085397542,NA
+Plan S,Plan S_4,Plan S_7,0.3075479596501841,NA
+Plan S,Plan S_4,Plan S_8,0.1884414588139388,NA
+Plan S,Plan S_4,Plan S_9,0.11203617870165447,NA
+Plan S,Plan S_4,Plan S_10,0.1406444821170502,NA
+Plan S,Plan S_5,Plan S_6,0.0030261537305999735,NA
+Plan S,Plan S_5,Plan S_7,0.09973223053576268,NA
+Plan S,Plan S_5,Plan S_8,0.2195020892285514,NA
+Plan S,Plan S_5,Plan S_9,0.137552516048077,NA
+Plan S,Plan S_5,Plan S_10,0.19075197468189056,NA
+Plan S,Plan S_6,Plan S_7,0.05387334789198002,NA
+Plan S,Plan S_6,Plan S_8,0.1540975227473762,NA
+Plan S,Plan S_6,Plan S_9,0.0686201158948359,NA
+Plan S,Plan S_6,Plan S_10,0.09896509205977301,NA
+Plan S,Plan S_7,Plan S_8,0.32828063968970234,NA
+Plan S,Plan S_7,Plan S_9,0.15513514021171743,NA
+Plan S,Plan S_7,Plan S_10,0.2632570969013238,NA
+Plan S,Plan S_8,Plan S_9,0.5168790156769721,NA
+Plan S,Plan S_8,Plan S_10,0.884495544084873,NA
+Plan S,Plan S_9,Plan S_10,0.5774634109941842,NA
+Positionality,Positionality_1,Positionality_2,0.27095323796578197,NA
+Positionality,Positionality_1,Positionality_3,0.2679109869382167,NA
+Positionality,Positionality_2,Positionality_3,0.1182108311720613,NA
+Post Hoc,Post Hoc_1,Post Hoc_3,0.19532409054858543,NA
+Post Publication Peer Review,Post Publication Peer Review_1,Post Publication Peer Review_2,0.10885849216561072,NA
+Post Publication Peer Review,Post Publication Peer Review_1,Post Publication Peer Review_3,0.5142779778819824,NA
+Post Publication Peer Review,Post Publication Peer Review_2,Post Publication Peer Review_3,0.16093256753399665,NA
+Posterior distribution,Posterior distribution_1,Posterior distribution_2,0.3420588863106972,NA
+Predatory Publishing,Predatory Publishing_1,Predatory Publishing_2,0.41517794982581985,NA
+Preprint,Preprint_1,Preprint_2,0.4980163618462633,NA
+Preprint,Preprint_1,Preprint_3,0.2206717055184671,NA
+Preprint,Preprint_2,Preprint_3,0.29372894836768426,NA
+Preregistration,Preregistration_1,Preregistration_2,0.2777157699722531,NA
+Preregistration,Preregistration_1,Preregistration_3,0.5302298442925437,NA
+Preregistration,Preregistration_1,Preregistration_4,0.3540838153569428,NA
+Preregistration,Preregistration_1,Preregistration_5,0.521548963510645,NA
+Preregistration,Preregistration_2,Preregistration_3,0.15238688025561506,NA
+Preregistration,Preregistration_2,Preregistration_4,0.32863245163238625,NA
+Preregistration,Preregistration_2,Preregistration_5,0.22476085048773156,NA
+Preregistration,Preregistration_3,Preregistration_4,0.3458997304699905,NA
+Preregistration,Preregistration_3,Preregistration_5,0.7084081733889049,NA
+Preregistration,Preregistration_4,Preregistration_5,0.3373175058895431,NA
+Prior distribution,Prior distribution_1,Prior distribution_2,0.36414955061689225,NA
+Pseudoreplication,Pseudoreplication_1,Pseudoreplication_2,0.37560991761634854,NA
+PubPeer,PubPeer_1,PubPeer_2,0.004503292594124467,NA
+PubPeer,PubPeer_1,PubPeer_3,-0.03411748422577348,NA
+PubPeer,PubPeer_1,PubPeer_4,0.008073633374050204,NA
+PubPeer,PubPeer_2,PubPeer_3,0.29529644143286804,NA
+PubPeer,PubPeer_2,PubPeer_4,0.24758422575629294,NA
+PubPeer,PubPeer_3,PubPeer_4,0.33877854536643404,NA
+Public Trust in Science,Public Trust in Science_1,Public Trust in Science_2,0.10564776463057747,NA
+Public Trust in Science,Public Trust in Science_1,Public Trust in Science_3,0.2316469479363586,NA
+Public Trust in Science,Public Trust in Science_1,Public Trust in Science_4,0.321744985852637,NA
+Public Trust in Science,Public Trust in Science_1,Public Trust in Science_5,0.30149382258274177,NA
+Public Trust in Science,Public Trust in Science_1,Public Trust in Science_6,0.2799976970702091,NA
+Public Trust in Science,Public Trust in Science_1,Public Trust in Science_7,0.053492725783324806,NA
+Public Trust in Science,Public Trust in Science_1,Public Trust in Science_8,0.13569644300366923,NA
+Public Trust in Science,Public Trust in Science_1,Public Trust in Science_9,0.18103223981101593,NA
+Public Trust in Science,Public Trust in Science_2,Public Trust in Science_3,0.14142446263928682,NA
+Public Trust in Science,Public Trust in Science_2,Public Trust in Science_4,0.24205083613464676,NA
+Public Trust in Science,Public Trust in Science_2,Public Trust in Science_5,0.09303346975270411,NA
+Public Trust in Science,Public Trust in Science_2,Public Trust in Science_6,0.22094939423313217,NA
+Public Trust in Science,Public Trust in Science_2,Public Trust in Science_7,0.10246252722031192,NA
+Public Trust in Science,Public Trust in Science_2,Public Trust in Science_8,0.1197956072564778,NA
+Public Trust in Science,Public Trust in Science_2,Public Trust in Science_9,0.2445784249930456,NA
+Public Trust in Science,Public Trust in Science_3,Public Trust in Science_4,0.5027757047454121,NA
+Public Trust in Science,Public Trust in Science_3,Public Trust in Science_5,0.5391675206022836,NA
+Public Trust in Science,Public Trust in Science_3,Public Trust in Science_6,0.2150041760688277,NA
+Public Trust in Science,Public Trust in Science_3,Public Trust in Science_7,0.13884874543422995,NA
+Public Trust in Science,Public Trust in Science_3,Public Trust in Science_8,0.41263547095043673,NA
+Public Trust in Science,Public Trust in Science_3,Public Trust in Science_9,0.34523342663519635,NA
+Public Trust in Science,Public Trust in Science_4,Public Trust in Science_5,0.3313770853125354,NA
+Public Trust in Science,Public Trust in Science_4,Public Trust in Science_6,0.2995312674178597,NA
+Public Trust in Science,Public Trust in Science_4,Public Trust in Science_7,0.11210926434607225,NA
+Public Trust in Science,Public Trust in Science_4,Public Trust in Science_8,0.349260177498309,NA
+Public Trust in Science,Public Trust in Science_4,Public Trust in Science_9,0.4625850523725917,NA
+Public Trust in Science,Public Trust in Science_5,Public Trust in Science_6,0.3473743186121204,NA
+Public Trust in Science,Public Trust in Science_5,Public Trust in Science_7,0.127692343105715,NA
+Public Trust in Science,Public Trust in Science_5,Public Trust in Science_8,0.1833819280708973,NA
+Public Trust in Science,Public Trust in Science_5,Public Trust in Science_9,0.36092747794175145,NA
+Public Trust in Science,Public Trust in Science_6,Public Trust in Science_7,0.14131466158574668,NA
+Public Trust in Science,Public Trust in Science_6,Public Trust in Science_8,0.2772513676723077,NA
+Public Trust in Science,Public Trust in Science_6,Public Trust in Science_9,0.28497629042577916,NA
+Public Trust in Science,Public Trust in Science_7,Public Trust in Science_8,0.20873596235141634,NA
+Public Trust in Science,Public Trust in Science_7,Public Trust in Science_9,0.15672814439802507,NA
+Public Trust in Science,Public Trust in Science_8,Public Trust in Science_9,0.3074762849643139,NA
+Publication bias (File Drawer Problem),Publication bias (File Drawer Problem)_1,Publication bias (File Drawer Problem)_2,0.47536554308707807,NA
+Publish or Perish,Publish or Perish_1,Publish or Perish_2,0.08855507981237068,NA
+Publish or Perish,Publish or Perish_1,Publish or Perish_3,0.09467922894049988,NA
+Publish or Perish,Publish or Perish_1,Publish or Perish_4,-0.02877060609349839,NA
+Publish or Perish,Publish or Perish_1,Publish or Perish_5,0.15257666345737178,NA
+Publish or Perish,Publish or Perish_2,Publish or Perish_3,0.6721608868719987,NA
+Publish or Perish,Publish or Perish_2,Publish or Perish_4,0.3343119504933796,NA
+Publish or Perish,Publish or Perish_2,Publish or Perish_5,0.14222957629568964,NA
+Publish or Perish,Publish or Perish_3,Publish or Perish_4,0.2100006492961168,NA
+Publish or Perish,Publish or Perish_3,Publish or Perish_5,0.13395347360624651,NA
+Publish or Perish,Publish or Perish_4,Publish or Perish_5,0.2005085365408601,NA
+Python,Python_1,Python_2,0.14288254105872564,NA
+Python,Python_1,Python_3,0.6698125751651708,NA
+Python,Python_1,Python_4,0.10906660359527501,NA
+Python,Python_2,Python_3,0.1676965962534413,NA
+Python,Python_2,Python_4,0.09571355952188765,NA
+Python,Python_3,Python_4,0.02163860342883336,NA
+Qualitative research,Qualitative research_1,Qualitative research_2,0.3418917727865439,NA
+Quantitative research,Quantitative research_1,Quantitative research_2,0.396496594108085,NA
+RIOT Science Club,RIOT Science Club_1,RIOT Science Club_2,0.0404318825361502,NA
+RIOT Science Club,RIOT Science Club_1,RIOT Science Club_3,0.05925710023106312,NA
+RIOT Science Club,RIOT Science Club_1,RIOT Science Club_4,0.041560851995212283,NA
+RIOT Science Club,RIOT Science Club_2,RIOT Science Club_3,0.3544138418814196,NA
+RIOT Science Club,RIOT Science Club_2,RIOT Science Club_4,0.07219942818069908,NA
+RIOT Science Club,RIOT Science Club_3,RIOT Science Club_4,0.16709559739054392,NA
+Red Teams,Red Teams_1,Red Teams_2,0.3207884239508369,NA
+Red Teams,Red Teams_1,Red Teams_3,0.26581263788125753,NA
+Red Teams,Red Teams_2,Red Teams_3,0.8544188644419971,NA
+Reflexivity,Reflexivity_1,Reflexivity_2,0.27942078623447075,NA
+Registered Report,Registered Report_1,Registered Report_2,0.12533181591782813,NA
+Registered Report,Registered Report_1,Registered Report_3,0.11185831813057186,NA
+Registered Report,Registered Report_1,Registered Report_4,0.6322318524037867,NA
+Registered Report,Registered Report_2,Registered Report_3,0.7738850903028276,NA
+Registered Report,Registered Report_2,Registered Report_4,0.24986000238371214,NA
+Registered Report,Registered Report_3,Registered Report_4,0.24578791883937037,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_2,0.28845109710855743,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_3,-0.02149905892913873,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_4,0.23660654184952823,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_5,0.20162397556129147,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_6,0.12010926712883246,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_7,0.2267449613865159,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_8,0.2523833035001962,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_9,0.0180079938708871,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_10,0.1093735713572956,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_1,Registry of Research Data Repositories_11,-0.013092060447654702,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_2,Registry of Research Data Repositories_3,0.25030018557321926,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_2,Registry of Research Data Repositories_4,0.16812323498958906,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_2,Registry of Research Data Repositories_5,0.1613543301583227,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_2,Registry of Research Data Repositories_6,0.2184346121338577,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_2,Registry of Research Data Repositories_7,0.29535587157937293,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_2,Registry of Research Data Repositories_8,0.664797935726781,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_2,Registry of Research Data Repositories_9,0.014014153533596536,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_2,Registry of Research Data Repositories_10,0.3551482706204029,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_2,Registry of Research Data Repositories_11,0.2995228597090602,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_3,Registry of Research Data Repositories_4,0.12225713112695116,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_3,Registry of Research Data Repositories_5,0.06307733984321398,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_3,Registry of Research Data Repositories_6,0.09113122341326334,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_3,Registry of Research Data Repositories_7,0.07720622333142607,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_3,Registry of Research Data Repositories_8,0.26114662501502517,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_3,Registry of Research Data Repositories_9,-0.013171198240213162,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_3,Registry of Research Data Repositories_10,0.2509315055197158,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_3,Registry of Research Data Repositories_11,0.3290564179884656,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_4,Registry of Research Data Repositories_5,0.8160630842124086,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_4,Registry of Research Data Repositories_6,0.12336713556842373,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_4,Registry of Research Data Repositories_7,0.260451963980031,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_4,Registry of Research Data Repositories_8,0.1479657967146552,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_4,Registry of Research Data Repositories_9,0.12764453824489005,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_4,Registry of Research Data Repositories_10,0.1460712653902835,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_4,Registry of Research Data Repositories_11,0.028424451216962607,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_5,Registry of Research Data Repositories_6,0.24425926626536107,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_5,Registry of Research Data Repositories_7,0.263479526860028,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_5,Registry of Research Data Repositories_8,0.14312018865209494,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_5,Registry of Research Data Repositories_9,0.1244423959382887,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_5,Registry of Research Data Repositories_10,0.08666379467462501,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_5,Registry of Research Data Repositories_11,0.06828276242891694,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_6,Registry of Research Data Repositories_7,0.25336073582822094,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_6,Registry of Research Data Repositories_8,0.4761884093534337,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_6,Registry of Research Data Repositories_9,0.012972333892308485,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_6,Registry of Research Data Repositories_10,0.16888780889885488,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_6,Registry of Research Data Repositories_11,0.04762727033525838,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_7,Registry of Research Data Repositories_8,0.34983679951048974,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_7,Registry of Research Data Repositories_9,0.20627703763298466,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_7,Registry of Research Data Repositories_10,0.145049919246782,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_7,Registry of Research Data Repositories_11,0.17617928981979786,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_8,Registry of Research Data Repositories_9,0.050107069586728156,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_8,Registry of Research Data Repositories_10,0.3763851749919907,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_8,Registry of Research Data Repositories_11,0.30236320864357935,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_9,Registry of Research Data Repositories_10,0.035997077442346495,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_9,Registry of Research Data Repositories_11,0.10309372911588996,NA
+Registry of Research Data Repositories,Registry of Research Data Repositories_10,Registry of Research Data Repositories_11,0.35989319239088324,NA
+Reliability,Reliability_1,Reliability_2,0.19961503959976168,NA
+Reliability,Reliability_1,Reliability_3,0.637351020512179,NA
+Reliability,Reliability_1,Reliability_4,0.18049797205468404,NA
+Reliability,Reliability_2,Reliability_3,0.18455460646630362,NA
+Reliability,Reliability_2,Reliability_4,0.2263811767967228,NA
+Reliability,Reliability_3,Reliability_4,0.23101735905492327,NA
+Repeatability,Repeatability_1,Repeatability_2,0.3114329180318763,NA
+Replicability,Replicability_1,Replicability_2,0.5082858104738943,NA
+Replication Markets,Replication Markets_1,Replication Markets_2,-0.0107176433537516,NA
+Replication Markets,Replication Markets_1,Replication Markets_3,-0.019679246742876164,NA
+Replication Markets,Replication Markets_1,Replication Markets_4,-0.03529060860322504,NA
+Replication Markets,Replication Markets_1,Replication Markets_5,-0.03225636387313627,NA
+Replication Markets,Replication Markets_1,Replication Markets_6,-0.05840259747218507,NA
+Replication Markets,Replication Markets_1,Replication Markets_7,-0.01832066769125768,NA
+Replication Markets,Replication Markets_1,Replication Markets_8,-0.0167564430347389,NA
+Replication Markets,Replication Markets_1,Replication Markets_9,-0.013365931160236927,NA
+Replication Markets,Replication Markets_1,Replication Markets_10,0.06692351920054587,NA
+Replication Markets,Replication Markets_1,Replication Markets_11,0.027930112667596506,NA
+Replication Markets,Replication Markets_2,Replication Markets_3,0.12281790064320257,NA
+Replication Markets,Replication Markets_2,Replication Markets_4,0.44692126271176424,NA
+Replication Markets,Replication Markets_2,Replication Markets_5,0.4338892136704223,NA
+Replication Markets,Replication Markets_2,Replication Markets_6,0.3006526416970322,NA
+Replication Markets,Replication Markets_2,Replication Markets_7,0.202477165007827,NA
+Replication Markets,Replication Markets_2,Replication Markets_8,0.12398722656063874,NA
+Replication Markets,Replication Markets_2,Replication Markets_9,0.324013196678557,NA
+Replication Markets,Replication Markets_2,Replication Markets_10,0.11531742404588029,NA
+Replication Markets,Replication Markets_2,Replication Markets_11,-0.0014247138610136787,NA
+Replication Markets,Replication Markets_3,Replication Markets_4,0.1319891730113706,NA
+Replication Markets,Replication Markets_3,Replication Markets_5,0.0755331676829133,NA
+Replication Markets,Replication Markets_3,Replication Markets_6,0.1321537084102608,NA
+Replication Markets,Replication Markets_3,Replication Markets_7,0.1760967901894258,NA
+Replication Markets,Replication Markets_3,Replication Markets_8,0.1020061060423964,NA
+Replication Markets,Replication Markets_3,Replication Markets_9,0.15244543242044178,NA
+Replication Markets,Replication Markets_3,Replication Markets_10,0.13976692011810332,NA
+Replication Markets,Replication Markets_3,Replication Markets_11,0.133794375826018,NA
+Replication Markets,Replication Markets_4,Replication Markets_5,0.4161160125157658,NA
+Replication Markets,Replication Markets_4,Replication Markets_6,0.2982544391284643,NA
+Replication Markets,Replication Markets_4,Replication Markets_7,0.2277460908330497,NA
+Replication Markets,Replication Markets_4,Replication Markets_8,0.06621343292375105,NA
+Replication Markets,Replication Markets_4,Replication Markets_9,0.24734940241344766,NA
+Replication Markets,Replication Markets_4,Replication Markets_10,0.13688332317375174,NA
+Replication Markets,Replication Markets_4,Replication Markets_11,0.18765885462714127,NA
+Replication Markets,Replication Markets_5,Replication Markets_6,0.28580062112832744,NA
+Replication Markets,Replication Markets_5,Replication Markets_7,0.33955194238818504,NA
+Replication Markets,Replication Markets_5,Replication Markets_8,0.2213182246906793,NA
+Replication Markets,Replication Markets_5,Replication Markets_9,0.3202153356887405,NA
+Replication Markets,Replication Markets_5,Replication Markets_10,0.10199522528049715,NA
+Replication Markets,Replication Markets_5,Replication Markets_11,0.14796578895449156,NA
+Replication Markets,Replication Markets_6,Replication Markets_7,0.5007687022243515,NA
+Replication Markets,Replication Markets_6,Replication Markets_8,0.24858621565294917,NA
+Replication Markets,Replication Markets_6,Replication Markets_9,0.32592754543257185,NA
+Replication Markets,Replication Markets_6,Replication Markets_10,0.11980879878928663,NA
+Replication Markets,Replication Markets_6,Replication Markets_11,0.11262138602841333,NA
+Replication Markets,Replication Markets_7,Replication Markets_8,0.46520142231867817,NA
+Replication Markets,Replication Markets_7,Replication Markets_9,0.252529031324409,NA
+Replication Markets,Replication Markets_7,Replication Markets_10,0.28235579141030925,NA
+Replication Markets,Replication Markets_7,Replication Markets_11,0.29481364367180096,NA
+Replication Markets,Replication Markets_8,Replication Markets_9,0.3104094044647361,NA
+Replication Markets,Replication Markets_8,Replication Markets_10,0.2606625642346745,NA
+Replication Markets,Replication Markets_8,Replication Markets_11,0.20781970436120561,NA
+Replication Markets,Replication Markets_9,Replication Markets_10,0.2740597908421976,NA
+Replication Markets,Replication Markets_9,Replication Markets_11,0.30762410301378507,NA
+Replication Markets,Replication Markets_10,Replication Markets_11,0.29032123362246787,NA
+Repository,Repository_1,Repository_2,0.3318963905979191,NA
+Reproducibility,Reproducibility_1,Reproducibility_2,0.497456624501954,NA
+Reproducibility Network,Reproducibility Network_1,Reproducibility Network_2,0.16595552244572143,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_1,Research Contribution Metric (*p*)_2,-0.04354706931051618,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_1,Research Contribution Metric (*p*)_3,-0.018360164840475375,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_1,Research Contribution Metric (*p*)_4,0.038963411770540544,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_1,Research Contribution Metric (*p*)_5,-0.06524639729078295,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_1,Research Contribution Metric (*p*)_6,-0.020047151523885216,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_1,Research Contribution Metric (*p*)_7,-0.07592933667095612,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_1,Research Contribution Metric (*p*)_8,-0.013674610658232106,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_2,Research Contribution Metric (*p*)_3,0.5946906401148522,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_2,Research Contribution Metric (*p*)_4,0.1678689348541189,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_2,Research Contribution Metric (*p*)_5,0.5241595353855637,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_2,Research Contribution Metric (*p*)_6,0.24736845913066222,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_2,Research Contribution Metric (*p*)_7,0.5626424961487253,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_2,Research Contribution Metric (*p*)_8,0.37735222115774975,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_3,Research Contribution Metric (*p*)_4,0.4174007124361157,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_3,Research Contribution Metric (*p*)_5,0.6475091160672419,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_3,Research Contribution Metric (*p*)_6,0.3212592620554667,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_3,Research Contribution Metric (*p*)_7,0.5580724037400145,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_3,Research Contribution Metric (*p*)_8,0.5267124974532433,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_4,Research Contribution Metric (*p*)_5,0.4170354330054431,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_4,Research Contribution Metric (*p*)_6,0.2804968013411711,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_4,Research Contribution Metric (*p*)_7,0.28427493501649326,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_4,Research Contribution Metric (*p*)_8,0.26098004901562133,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_5,Research Contribution Metric (*p*)_6,0.3628546829174056,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_5,Research Contribution Metric (*p*)_7,0.836262971125462,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_5,Research Contribution Metric (*p*)_8,0.4388791180785855,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_6,Research Contribution Metric (*p*)_7,0.3819977183330187,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_6,Research Contribution Metric (*p*)_8,0.2548695195035118,NA
+Research Contribution Metric (*p*),Research Contribution Metric (*p*)_7,Research Contribution Metric (*p*)_8,0.38400040291079485,NA
+Research Cycle,Research Cycle_1,Research Cycle_2,0.1277212948428671,NA
+Research Data Management,Research Data Management_1,Research Data Management_2,0.11994708781654066,NA
+Research Protocol,Research Protocol_1,Research Protocol_2,0.3662133114138145,NA
+Research integrity,Research integrity_1,Research integrity_2,0.1555517453608173,NA
+Research workflow,Research workflow_1,Research workflow_2,0.08627457516638531,NA
+Research workflow,Research workflow_1,Research workflow_3,0.18072360651523778,NA
+Research workflow,Research workflow_1,Research workflow_4,0.2961443621403653,NA
+Research workflow,Research workflow_1,Research workflow_5,0.17890114315021083,NA
+Research workflow,Research workflow_1,Research workflow_6,0.06426995988827355,NA
+Research workflow,Research workflow_1,Research workflow_7,0.007574109700519341,NA
+Research workflow,Research workflow_1,Research workflow_8,0.05186469815266595,NA
+Research workflow,Research workflow_1,Research workflow_9,-0.008923226403003992,NA
+Research workflow,Research workflow_1,Research workflow_10,0.048201858042364085,NA
+Research workflow,Research workflow_1,Research workflow_11,0.010125246002698415,NA
+Research workflow,Research workflow_2,Research workflow_3,0.19775709502425065,NA
+Research workflow,Research workflow_2,Research workflow_4,0.28877498827482745,NA
+Research workflow,Research workflow_2,Research workflow_5,0.04653900186459618,NA
+Research workflow,Research workflow_2,Research workflow_6,0.08279789442687097,NA
+Research workflow,Research workflow_2,Research workflow_7,0.10099019536454902,NA
+Research workflow,Research workflow_2,Research workflow_8,-0.018530707467438585,NA
+Research workflow,Research workflow_2,Research workflow_9,0.16652231554113872,NA
+Research workflow,Research workflow_2,Research workflow_10,0.061659051908945335,NA
+Research workflow,Research workflow_2,Research workflow_11,0.08200657846401829,NA
+Research workflow,Research workflow_3,Research workflow_4,0.16353373118527903,NA
+Research workflow,Research workflow_3,Research workflow_5,0.1932296780874405,NA
+Research workflow,Research workflow_3,Research workflow_6,0.2082748738671307,NA
+Research workflow,Research workflow_3,Research workflow_7,0.11659361819201929,NA
+Research workflow,Research workflow_3,Research workflow_8,0.016340906903965082,NA
+Research workflow,Research workflow_3,Research workflow_9,0.0915780630248291,NA
+Research workflow,Research workflow_3,Research workflow_10,-0.030556817977901912,NA
+Research workflow,Research workflow_3,Research workflow_11,0.14790589198419968,NA
+Research workflow,Research workflow_4,Research workflow_5,0.13409244779872065,NA
+Research workflow,Research workflow_4,Research workflow_6,0.2015033384466352,NA
+Research workflow,Research workflow_4,Research workflow_7,0.03652089996837473,NA
+Research workflow,Research workflow_4,Research workflow_8,-0.06052181360395805,NA
+Research workflow,Research workflow_4,Research workflow_9,0.11239132854331056,NA
+Research workflow,Research workflow_4,Research workflow_10,0.2422648473377748,NA
+Research workflow,Research workflow_4,Research workflow_11,-0.05550531972391826,NA
+Research workflow,Research workflow_5,Research workflow_6,0.09380359988262087,NA
+Research workflow,Research workflow_5,Research workflow_7,0.05882544401735566,NA
+Research workflow,Research workflow_5,Research workflow_8,0.03302274770217197,NA
+Research workflow,Research workflow_5,Research workflow_9,0.041612579737270144,NA
+Research workflow,Research workflow_5,Research workflow_10,0.08921826232110854,NA
+Research workflow,Research workflow_5,Research workflow_11,0.2696033610654365,NA
+Research workflow,Research workflow_6,Research workflow_7,-0.03418439906927977,NA
+Research workflow,Research workflow_6,Research workflow_8,-0.1333418548234831,NA
+Research workflow,Research workflow_6,Research workflow_9,0.021565815291201752,NA
+Research workflow,Research workflow_6,Research workflow_10,0.27893009033757177,NA
+Research workflow,Research workflow_6,Research workflow_11,0.08080529323345736,NA
+Research workflow,Research workflow_7,Research workflow_8,0.17573504102382514,NA
+Research workflow,Research workflow_7,Research workflow_9,0.06410913489258943,NA
+Research workflow,Research workflow_7,Research workflow_10,0.0035038333879621668,NA
+Research workflow,Research workflow_7,Research workflow_11,0.12530853050656524,NA
+Research workflow,Research workflow_8,Research workflow_9,0.09712364263627976,NA
+Research workflow,Research workflow_8,Research workflow_10,-0.023972060270116908,NA
+Research workflow,Research workflow_8,Research workflow_11,0.06001619022364171,NA
+Research workflow,Research workflow_9,Research workflow_10,-0.04242794460011913,NA
+Research workflow,Research workflow_9,Research workflow_11,-0.02331379222642147,NA
+Research workflow,Research workflow_10,Research workflow_11,0.0203026822344803,NA
+Responsible Research and Innovation,Responsible Research and Innovation_1,Responsible Research and Innovation_2,0.04050131015443634,NA
+Reverse p-hacking,Reverse p-hacking_1,Reverse p-hacking_2,0.1213971563477165,NA
+Reverse p-hacking,Reverse p-hacking_1,Reverse p-hacking_3,0.09486859688848492,NA
+Reverse p-hacking,Reverse p-hacking_1,Reverse p-hacking_4,0.06592219560505429,NA
+Reverse p-hacking,Reverse p-hacking_2,Reverse p-hacking_3,0.3467436317951775,NA
+Reverse p-hacking,Reverse p-hacking_2,Reverse p-hacking_4,0.3878962499160392,NA
+Reverse p-hacking,Reverse p-hacking_3,Reverse p-hacking_4,0.08642347127153605,NA
+Robustness (analyses),Robustness (analyses)_1,Robustness (analyses)_2,0.02017593862237704,NA
+Robustness (analyses),Robustness (analyses)_1,Robustness (analyses)_3,0.07693450859213535,NA
+Robustness (analyses),Robustness (analyses)_1,Robustness (analyses)_4,-0.00418220391100019,NA
+Robustness (analyses),Robustness (analyses)_1,Robustness (analyses)_5,-0.01636800249118971,NA
+Robustness (analyses),Robustness (analyses)_1,Robustness (analyses)_6,0.07170420362856766,NA
+Robustness (analyses),Robustness (analyses)_1,Robustness (analyses)_7,-0.03415389891094114,NA
+Robustness (analyses),Robustness (analyses)_1,Robustness (analyses)_8,-0.03750876579193507,NA
+Robustness (analyses),Robustness (analyses)_2,Robustness (analyses)_3,0.22882556193404208,NA
+Robustness (analyses),Robustness (analyses)_2,Robustness (analyses)_4,0.1444334061828542,NA
+Robustness (analyses),Robustness (analyses)_2,Robustness (analyses)_5,0.12093954988679285,NA
+Robustness (analyses),Robustness (analyses)_2,Robustness (analyses)_6,0.18556656135786084,NA
+Robustness (analyses),Robustness (analyses)_2,Robustness (analyses)_7,0.011488472740976615,NA
+Robustness (analyses),Robustness (analyses)_2,Robustness (analyses)_8,0.07597064908369719,NA
+Robustness (analyses),Robustness (analyses)_3,Robustness (analyses)_4,0.17987568001693827,NA
+Robustness (analyses),Robustness (analyses)_3,Robustness (analyses)_5,0.10839672569653346,NA
+Robustness (analyses),Robustness (analyses)_3,Robustness (analyses)_6,0.5675994282565747,NA
+Robustness (analyses),Robustness (analyses)_3,Robustness (analyses)_7,-0.023384116118640188,NA
+Robustness (analyses),Robustness (analyses)_3,Robustness (analyses)_8,0.15432532091189333,NA
+Robustness (analyses),Robustness (analyses)_4,Robustness (analyses)_5,0.22144743963499633,NA
+Robustness (analyses),Robustness (analyses)_4,Robustness (analyses)_6,0.21448507756405405,NA
+Robustness (analyses),Robustness (analyses)_4,Robustness (analyses)_7,0.015732444627552414,NA
+Robustness (analyses),Robustness (analyses)_4,Robustness (analyses)_8,0.252482455836463,NA
+Robustness (analyses),Robustness (analyses)_5,Robustness (analyses)_6,0.05093546109474102,NA
+Robustness (analyses),Robustness (analyses)_5,Robustness (analyses)_7,0.034745802426955776,NA
+Robustness (analyses),Robustness (analyses)_5,Robustness (analyses)_8,0.05939589429375703,NA
+Robustness (analyses),Robustness (analyses)_6,Robustness (analyses)_7,-0.08102119128697394,NA
+Robustness (analyses),Robustness (analyses)_6,Robustness (analyses)_8,0.2647332282005324,NA
+Robustness (analyses),Robustness (analyses)_7,Robustness (analyses)_8,0.22950757923332693,NA
+STRANGE,STRANGE_1,STRANGE_3,0.045444884718921906,NA
+Salami slicing,Salami slicing_1,Salami slicing_2,0.20148687936516024,NA
+Salami slicing,Salami slicing_1,Salami slicing_3,0.5518977203750031,NA
+Salami slicing,Salami slicing_2,Salami slicing_3,0.05913157489336929,NA
+Scooping,Scooping_1,Scooping_2,0.1758692857520806,NA
+Scooping,Scooping_1,Scooping_3,0.030772492497773304,NA
+Scooping,Scooping_2,Scooping_3,-0.008500684450362188,NA
+Sensitive research,Sensitive research_1,Sensitive research_2,0.0878249273943789,NA
+Single-blind peer review,Single-blind peer review_1,Single-blind peer review_2,-0.03653429838534118,NA
+Single-blind peer review,Single-blind peer review_1,Single-blind peer review_3,0.1107222997147897,NA
+Single-blind peer review,Single-blind peer review_1,Single-blind peer review_4,0.038498945162617836,NA
+Single-blind peer review,Single-blind peer review_1,Single-blind peer review_5,0.057938363712024564,NA
+Single-blind peer review,Single-blind peer review_1,Single-blind peer review_6,-0.030970587371228916,NA
+Single-blind peer review,Single-blind peer review_1,Single-blind peer review_7,0.011937225586262274,NA
+Single-blind peer review,Single-blind peer review_1,Single-blind peer review_8,0.07118057572017124,NA
+Single-blind peer review,Single-blind peer review_1,Single-blind peer review_9,0.15184843402178339,NA
+Single-blind peer review,Single-blind peer review_2,Single-blind peer review_3,0.18703228775493894,NA
+Single-blind peer review,Single-blind peer review_2,Single-blind peer review_4,0.10875610007463281,NA
+Single-blind peer review,Single-blind peer review_2,Single-blind peer review_5,-0.04196290269727396,NA
+Single-blind peer review,Single-blind peer review_2,Single-blind peer review_6,-0.01777976578013487,NA
+Single-blind peer review,Single-blind peer review_2,Single-blind peer review_7,0.43732777601671324,NA
+Single-blind peer review,Single-blind peer review_2,Single-blind peer review_8,0.12330106826046756,NA
+Single-blind peer review,Single-blind peer review_2,Single-blind peer review_9,0.11444539512580029,NA
+Single-blind peer review,Single-blind peer review_3,Single-blind peer review_4,0.024234263096265855,NA
+Single-blind peer review,Single-blind peer review_3,Single-blind peer review_5,-0.01782552235500818,NA
+Single-blind peer review,Single-blind peer review_3,Single-blind peer review_6,0.011802252031099893,NA
+Single-blind peer review,Single-blind peer review_3,Single-blind peer review_7,0.16120544839394002,NA
+Single-blind peer review,Single-blind peer review_3,Single-blind peer review_8,0.08031902691420881,NA
+Single-blind peer review,Single-blind peer review_3,Single-blind peer review_9,0.11296056235913363,NA
+Single-blind peer review,Single-blind peer review_4,Single-blind peer review_5,0.7041343381969817,NA
+Single-blind peer review,Single-blind peer review_4,Single-blind peer review_6,0.10612416389287593,NA
+Single-blind peer review,Single-blind peer review_4,Single-blind peer review_7,0.22574809768346246,NA
+Single-blind peer review,Single-blind peer review_4,Single-blind peer review_8,0.8355433362836363,NA
+Single-blind peer review,Single-blind peer review_4,Single-blind peer review_9,-0.1286516585382674,NA
+Single-blind peer review,Single-blind peer review_5,Single-blind peer review_6,0.09999186723847844,NA
+Single-blind peer review,Single-blind peer review_5,Single-blind peer review_7,0.13142270684100235,NA
+Single-blind peer review,Single-blind peer review_5,Single-blind peer review_8,0.675440429848092,NA
+Single-blind peer review,Single-blind peer review_5,Single-blind peer review_9,-0.1261407547701376,NA
+Single-blind peer review,Single-blind peer review_6,Single-blind peer review_7,-0.03167338992672041,NA
+Single-blind peer review,Single-blind peer review_6,Single-blind peer review_8,0.11756423569737436,NA
+Single-blind peer review,Single-blind peer review_6,Single-blind peer review_9,-0.004540187373187374,NA
+Single-blind peer review,Single-blind peer review_7,Single-blind peer review_8,0.2648219916696929,NA
+Single-blind peer review,Single-blind peer review_7,Single-blind peer review_9,0.13961807865403825,NA
+Single-blind peer review,Single-blind peer review_8,Single-blind peer review_9,-0.06365854122367913,NA
+Slow science,Slow science_1,Slow science_2,0.05750104139434899,NA
+Social class,Social class_1,Social class_2,0.5327471526177949,NA
+Social integration,Social integration_1,Social integration_2,0.12215922894759533,NA
+Social integration,Social integration_1,Social integration_3,0.3842780007073789,NA
+Social integration,Social integration_2,Social integration_3,0.1292138173783012,NA
+Specification Curve Analysis,Specification Curve Analysis_1,Specification Curve Analysis_2,0.07167310121848952,NA
+Specification Curve Analysis,Specification Curve Analysis_1,Specification Curve Analysis_3,0.2868384654553208,NA
+Specification Curve Analysis,Specification Curve Analysis_1,Specification Curve Analysis_4,0.0459334241086188,NA
+Specification Curve Analysis,Specification Curve Analysis_1,Specification Curve Analysis_5,0.1924464349532708,NA
+Specification Curve Analysis,Specification Curve Analysis_1,Specification Curve Analysis_6,0.16309695137010605,NA
+Specification Curve Analysis,Specification Curve Analysis_2,Specification Curve Analysis_3,0.5519241445051747,NA
+Specification Curve Analysis,Specification Curve Analysis_2,Specification Curve Analysis_4,0.23199513666045374,NA
+Specification Curve Analysis,Specification Curve Analysis_2,Specification Curve Analysis_5,0.36279552269144427,NA
+Specification Curve Analysis,Specification Curve Analysis_2,Specification Curve Analysis_6,0.18579676241998405,NA
+Specification Curve Analysis,Specification Curve Analysis_3,Specification Curve Analysis_4,0.15003146536785736,NA
+Specification Curve Analysis,Specification Curve Analysis_3,Specification Curve Analysis_5,0.33504026086274785,NA
+Specification Curve Analysis,Specification Curve Analysis_3,Specification Curve Analysis_6,0.17745573713050883,NA
+Specification Curve Analysis,Specification Curve Analysis_4,Specification Curve Analysis_5,0.16421257774787318,NA
+Specification Curve Analysis,Specification Curve Analysis_4,Specification Curve Analysis_6,0.08092968252276703,NA
+Specification Curve Analysis,Specification Curve Analysis_5,Specification Curve Analysis_6,0.12659848192691955,NA
+Statistical Assumptions,Statistical Assumptions_1,Statistical Assumptions_2,0.1369286725431335,NA
+Statistical Assumptions,Statistical Assumptions_1,Statistical Assumptions_3,0.4132031402680544,NA
+Statistical Assumptions,Statistical Assumptions_2,Statistical Assumptions_3,0.16958508388514498,NA
+Statistical power,Statistical power_1,Statistical power_2,0.4393784263358334,NA
+Statistical significance,Statistical significance_1,Statistical significance_2,0.4760611446366141,NA
+Statistical validity,Statistical validity_1,Statistical validity_2,0.1907426199900111,NA
+Systematic Review,Systematic Review_1,Systematic Review_2,0.6588466769664479,NA
+TRUST Principles,TRUST Principles_1,TRUST Principles_2,0.05702602549903184,NA
+The Troubling Trio,The Troubling Trio_1,The Troubling Trio_2,0.00819933349019516,NA
+The Troubling Trio,The Troubling Trio_1,The Troubling Trio_3,-0.006691569651118954,NA
+The Troubling Trio,The Troubling Trio_1,The Troubling Trio_4,0.03427210288064293,NA
+The Troubling Trio,The Troubling Trio_1,The Troubling Trio_5,0.05092482638354361,NA
+The Troubling Trio,The Troubling Trio_1,The Troubling Trio_6,0.05600869548075934,NA
+The Troubling Trio,The Troubling Trio_2,The Troubling Trio_3,0.3640543353159069,NA
+The Troubling Trio,The Troubling Trio_2,The Troubling Trio_4,0.5426885005828541,NA
+The Troubling Trio,The Troubling Trio_2,The Troubling Trio_5,0.025924875474136765,NA
+The Troubling Trio,The Troubling Trio_2,The Troubling Trio_6,0.005977023392321657,NA
+The Troubling Trio,The Troubling Trio_3,The Troubling Trio_4,0.33733093688636434,NA
+The Troubling Trio,The Troubling Trio_3,The Troubling Trio_5,0.04525219678011149,NA
+The Troubling Trio,The Troubling Trio_3,The Troubling Trio_6,-0.08248260276780091,NA
+The Troubling Trio,The Troubling Trio_4,The Troubling Trio_5,0.08120961925901334,NA
+The Troubling Trio,The Troubling Trio_4,The Troubling Trio_6,-0.0661779053517712,NA
+The Troubling Trio,The Troubling Trio_5,The Troubling Trio_6,0.09777554498574842,NA
+Theory,Theory_1,Theory_2,0.42106196321897216,NA
+Theory,Theory_1,Theory_3,0.6255857421125117,NA
+Theory,Theory_1,Theory_4,0.2725259171930643,NA
+Theory,Theory_1,Theory_5,0.44738555187203094,NA
+Theory,Theory_1,Theory_6,0.22902087224615747,NA
+Theory,Theory_1,Theory_7,0.07567283715234617,NA
+Theory,Theory_1,Theory_8,0.3497894341143772,NA
+Theory,Theory_1,Theory_9,0.43801326639537724,NA
+Theory,Theory_2,Theory_3,0.4327876209472689,NA
+Theory,Theory_2,Theory_4,0.10535183424966184,NA
+Theory,Theory_2,Theory_5,0.28128631704848517,NA
+Theory,Theory_2,Theory_6,0.11849364218163462,NA
+Theory,Theory_2,Theory_7,0.10950183130033932,NA
+Theory,Theory_2,Theory_8,0.24901138212027416,NA
+Theory,Theory_2,Theory_9,0.05470657437422767,NA
+Theory,Theory_3,Theory_4,0.27833206358074764,NA
+Theory,Theory_3,Theory_5,0.34589556980350156,NA
+Theory,Theory_3,Theory_6,0.4174891234501908,NA
+Theory,Theory_3,Theory_7,0.13769240876645697,NA
+Theory,Theory_3,Theory_8,0.24620694242503616,NA
+Theory,Theory_3,Theory_9,0.39373232397681196,NA
+Theory,Theory_4,Theory_5,0.3164363120870474,NA
+Theory,Theory_4,Theory_6,0.18417306132625955,NA
+Theory,Theory_4,Theory_7,0.14180763016897027,NA
+Theory,Theory_4,Theory_8,0.2266633682162667,NA
+Theory,Theory_4,Theory_9,0.12230170821994163,NA
+Theory,Theory_5,Theory_6,0.15512113375468456,NA
+Theory,Theory_5,Theory_7,0.05142149081452164,NA
+Theory,Theory_5,Theory_8,0.316214498069653,NA
+Theory,Theory_5,Theory_9,0.1955622676401597,NA
+Theory,Theory_6,Theory_7,0.05794783063330362,NA
+Theory,Theory_6,Theory_8,0.04013359972531577,NA
+Theory,Theory_6,Theory_9,0.09793370574355567,NA
+Theory,Theory_7,Theory_8,6.22123059433545e-4,NA
+Theory,Theory_7,Theory_9,0.057864167568978234,NA
+Theory,Theory_8,Theory_9,0.1369967262335225,NA
+Theory building,Theory building_1,Theory building_2,0.24360492639100959,NA
+Transparency,Transparency_1,Transparency_2,0.304982074137468,NA
+Transparency,Transparency_1,Transparency_3,0.5126236140872577,NA
+Transparency,Transparency_1,Transparency_4,0.2290307072074715,NA
+Transparency,Transparency_1,Transparency_5,0.15030399455064433,NA
+Transparency,Transparency_1,Transparency_6,0.3148177495570292,NA
+Transparency,Transparency_1,Transparency_7,-0.019900644082274873,NA
+Transparency,Transparency_2,Transparency_3,0.2849482112263034,NA
+Transparency,Transparency_2,Transparency_4,0.5728081293507301,NA
+Transparency,Transparency_2,Transparency_5,0.5217931023185208,NA
+Transparency,Transparency_2,Transparency_6,0.7228837704822407,NA
+Transparency,Transparency_2,Transparency_7,0.24998547262453674,NA
+Transparency,Transparency_3,Transparency_4,0.2528749377668767,NA
+Transparency,Transparency_3,Transparency_5,0.14800805165199057,NA
+Transparency,Transparency_3,Transparency_6,0.3035353936761643,NA
+Transparency,Transparency_3,Transparency_7,0.0315283140566547,NA
+Transparency,Transparency_4,Transparency_5,0.7145975773489522,NA
+Transparency,Transparency_4,Transparency_6,0.6112338697181467,NA
+Transparency,Transparency_4,Transparency_7,0.06118004667239329,NA
+Transparency,Transparency_5,Transparency_6,0.5179949908562859,NA
+Transparency,Transparency_5,Transparency_7,0.06216365079631132,NA
+Transparency,Transparency_6,Transparency_7,0.12564899645422237,NA
+Type I error,Type I error_1,Type I error_2,0.591121001710929,NA
+Type II error,Type II error_1,Type II error_2,0.4946413193240257,NA
+Type M error,Type M error_1,Type M error_2,0.3403270731549383,NA
+Type S error,Type S error_1,Type S error_2,0.25321774566829175,NA
+Type S error,Type S error_1,Type S error_3,0.27521505115892664,NA
+Type S error,Type S error_1,Type S error_4,0.3621730735283764,NA
+Type S error,Type S error_1,Type S error_5,0.21350334066250126,NA
+Type S error,Type S error_1,Type S error_6,0.22752623954206277,NA
+Type S error,Type S error_1,Type S error_7,0.2743306231072267,NA
+Type S error,Type S error_1,Type S error_8,0.13925921483987566,NA
+Type S error,Type S error_1,Type S error_9,0.2583138643939162,NA
+Type S error,Type S error_1,Type S error_10,0.07531136656255494,NA
+Type S error,Type S error_1,Type S error_11,0.2023413682541003,NA
+Type S error,Type S error_2,Type S error_3,0.1907696624586613,NA
+Type S error,Type S error_2,Type S error_4,0.23353585352742695,NA
+Type S error,Type S error_2,Type S error_5,0.05438236670572417,NA
+Type S error,Type S error_2,Type S error_6,0.2591745863928865,NA
+Type S error,Type S error_2,Type S error_7,0.2765435524711502,NA
+Type S error,Type S error_2,Type S error_8,0.20495084888981344,NA
+Type S error,Type S error_2,Type S error_9,0.21474786345647506,NA
+Type S error,Type S error_2,Type S error_10,0.13420504265103714,NA
+Type S error,Type S error_2,Type S error_11,0.1453661567233831,NA
+Type S error,Type S error_3,Type S error_4,0.40473390099735135,NA
+Type S error,Type S error_3,Type S error_5,0.1880472018539496,NA
+Type S error,Type S error_3,Type S error_6,0.32394304984048367,NA
+Type S error,Type S error_3,Type S error_7,0.11076322266874594,NA
+Type S error,Type S error_3,Type S error_8,0.23388691514066995,NA
+Type S error,Type S error_3,Type S error_9,0.1986859663923229,NA
+Type S error,Type S error_3,Type S error_10,0.05839162495797786,NA
+Type S error,Type S error_3,Type S error_11,0.17941259759886166,NA
+Type S error,Type S error_4,Type S error_5,0.21231841814340607,NA
+Type S error,Type S error_4,Type S error_6,0.27632475949553126,NA
+Type S error,Type S error_4,Type S error_7,0.27137774097760003,NA
+Type S error,Type S error_4,Type S error_8,0.35460534251696574,NA
+Type S error,Type S error_4,Type S error_9,0.47533836816245717,NA
+Type S error,Type S error_4,Type S error_10,0.12969435968773874,NA
+Type S error,Type S error_4,Type S error_11,0.28030120982992424,NA
+Type S error,Type S error_5,Type S error_6,0.15761675303574002,NA
+Type S error,Type S error_5,Type S error_7,0.20357691316613216,NA
+Type S error,Type S error_5,Type S error_8,0.1341012537863692,NA
+Type S error,Type S error_5,Type S error_9,0.1415604016603679,NA
+Type S error,Type S error_5,Type S error_10,0.014456333700217433,NA
+Type S error,Type S error_5,Type S error_11,0.10471757004862497,NA
+Type S error,Type S error_6,Type S error_7,0.05377242948376001,NA
+Type S error,Type S error_6,Type S error_8,0.16255595429947822,NA
+Type S error,Type S error_6,Type S error_9,0.20679187616682088,NA
+Type S error,Type S error_6,Type S error_10,0.16295290369396007,NA
+Type S error,Type S error_6,Type S error_11,0.11265525762436106,NA
+Type S error,Type S error_7,Type S error_8,0.2603820853715781,NA
+Type S error,Type S error_7,Type S error_9,0.2256350281150139,NA
+Type S error,Type S error_7,Type S error_10,-0.011419519774451341,NA
+Type S error,Type S error_7,Type S error_11,0.14999103387173732,NA
+Type S error,Type S error_8,Type S error_9,0.3299655341303845,NA
+Type S error,Type S error_8,Type S error_10,0.024053178635636625,NA
+Type S error,Type S error_8,Type S error_11,0.24811559567220012,NA
+Type S error,Type S error_9,Type S error_10,0.03469700413858952,NA
+Type S error,Type S error_9,Type S error_11,0.23779513065654492,NA
+Type S error,Type S error_10,Type S error_11,1.1888027121287905e-4,NA
+Validity,Validity_1,Validity_2,0.36101934557912596,NA
+Validity,Validity_1,Validity_3,0.09870823583579885,NA
+Validity,Validity_1,Validity_4,0.46750701551587825,NA
+Validity,Validity_1,Validity_5,0.26567387893882205,NA
+Validity,Validity_2,Validity_3,0.290614686969344,NA
+Validity,Validity_2,Validity_4,0.19101881417373118,NA
+Validity,Validity_2,Validity_5,0.20520322914316919,NA
+Validity,Validity_3,Validity_4,-0.044313170411356205,NA
+Validity,Validity_3,Validity_5,0.06705237498663144,NA
+Validity,Validity_4,Validity_5,0.2139968487485351,NA
+Version control,Version control_1,Version control_2,0.38343005046011863,NA
+Webometrics,Webometrics_1,Webometrics_2,0.5065540574693033,NA
+Z-Curve,Z-Curve_1,Z-Curve_2,0.2032166231632568,NA

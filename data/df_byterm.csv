@@ -1,0 +1,258 @@
+term,total_definitions,tokens,types,type_to_token_ratio,avg_similarity,cluster,cluster_name
+AMNESIA,3,32,26,0.8125,NA,1,Cluster 1
+ARRIVE Guidelines,3,56,44,0.7857142857142857,NA,1,Cluster 1
+Abstract Bias,1,46,31,0.6739130434782609,NA,3,Cluster 3
+Academic Impact,2,54,46,0.8518518518518519,NA,3,Cluster 3
+Accessibility,3,92,83,0.9021739130434783,NA,1,Cluster 1
+Ad hominem bias,5,70,52,0.7428571428571429,NA,1,Cluster 1
+Adversarial (collaborative) commentary,3,53,49,0.9245283018867925,NA,2,Cluster 2
+Adversarial collaboration,3,60,51,0.85,NA,2,Cluster 2
+Affiliation bias,1,25,22,0.88,NA,2,Cluster 2
+Aleatoric uncertainty,1,24,23,0.9583333333333334,NA,3,Cluster 3
+Altmetrics,2,50,41,0.82,NA,3,Cluster 3
+Analytic Flexibility,1,49,40,0.8163265306122449,NA,3,Cluster 3
+Anonymity,4,74,57,0.7702702702702703,NA,1,Cluster 1
+Article Processing Charge (APC),1,83,73,0.8795180722891566,NA,4,Cluster 4
+Authorship,3,52,45,0.8653846153846154,NA,1,Cluster 1
+Auxiliary Hypothesis,1,34,29,0.8529411764705882,NA,3,Cluster 3
+BIDS data structure,11,99,82,0.8282828282828283,NA,1,Cluster 1
+BIZARRE,3,53,47,0.8867924528301887,NA,1,Cluster 1
+Badges (Open Science),3,78,62,0.7948717948717948,NA,1,Cluster 1
+Bayes Factor,2,70,47,0.6714285714285714,NA,3,Cluster 3
+Bayesian Inference,3,56,45,0.8035714285714286,NA,3,Cluster 3
+Bayesian Parameter Estimation,1,79,60,0.759493670886076,NA,3,Cluster 3
+Bottom-up approach (to Open Scholarship),1,62,57,0.9193548387096774,NA,2,Cluster 2
+Bracketing Interviews,2,53,44,0.8301886792452831,NA,2,Cluster 2
+Bropenscience,1,60,56,0.9333333333333333,NA,2,Cluster 2
+CARKing,3,32,26,0.8125,NA,1,Cluster 1
+CKAN,1,29,25,0.8620689655172413,NA,4,Cluster 4
+COAR Community Framework for Good Practices in Repositories,1,26,24,0.9230769230769231,NA,4,Cluster 4
+CRediT,11,132,104,0.7878787878787878,NA,1,Cluster 1
+Center for Open Science (COS),10,48,44,0.9166666666666666,NA,1,Cluster 1
+Citation Diversity Statement,2,57,51,0.8947368421052632,NA,1,Cluster 1
+Citation bias,11,145,121,0.8344827586206897,NA,1,Cluster 1
+Citizen Science,2,43,34,0.7906976744186046,NA,2,Cluster 2
+Co-production,1,49,40,0.8163265306122449,NA,2,Cluster 2
+Code review,3,59,52,0.8813559322033898,NA,4,Cluster 4
+Codebook,4,57,52,0.9122807017543859,NA,1,Cluster 1
+Collaborative Replication and Education Project (CREP),1,47,37,0.7872340425531915,NA,2,Cluster 2
+Committee on Best Practices in Data Analysis and Sharing (COBIDAS),1,44,36,0.8181818181818182,NA,4,Cluster 4
+Communality,4,37,34,0.918918918918919,NA,1,Cluster 1
+Community Projects,2,57,46,0.8070175438596491,NA,2,Cluster 2
+Compendium,3,33,29,0.8787878787878788,NA,1,Cluster 1
+Computational reproducibility,2,63,53,0.8412698412698413,NA,1,Cluster 1
+Conceptual replication,3,84,70,0.8333333333333334,NA,1,Cluster 1
+Confirmation bias,2,33,26,0.7878787878787878,NA,3,Cluster 3
+Confirmatory analyses,2,52,44,0.8461538461538461,NA,1,Cluster 1
+Conflict of interest,3,108,88,0.8148148148148148,NA,1,Cluster 1
+Consortium authorship,1,53,43,0.8113207547169812,NA,4,Cluster 4
+Constraints on Generality (COG),2,48,42,0.875,NA,1,Cluster 1
+Construct validity,3,111,78,0.7027027027027027,NA,3,Cluster 3
+Content validity,5,67,55,0.8208955223880597,NA,1,Cluster 1
+Contribution,4,21,19,0.9047619047619048,NA,1,Cluster 1
+Corrigendum,3,60,46,0.7666666666666667,NA,3,Cluster 3
+Creative Commons (CC) license,1,58,49,0.8448275862068966,NA,4,Cluster 4
+Creative destruction approach to replication,1,33,29,0.8787878787878788,NA,2,Cluster 2
+Credibility revolution,2,42,37,0.8809523809523809,NA,3,Cluster 3
+Criterion validity,2,62,49,0.7903225806451613,NA,3,Cluster 3
+Crowdsourced Research,2,137,107,0.781021897810219,NA,2,Cluster 2
+Cultural taxation,2,71,59,0.8309859154929577,NA,1,Cluster 1
+Cumulative science,2,54,45,0.8333333333333334,NA,1,Cluster 1
+DOI (digital object identifier),1,50,45,0.9,NA,4,Cluster 4
+DORA,1,47,39,0.8297872340425532,NA,2,Cluster 2
+Data Access and Research Transparency (DA-RT),1,83,64,0.7710843373493976,NA,2,Cluster 2
+Data management plan (DMP),1,35,26,0.7428571428571429,NA,4,Cluster 4
+Data sharing,3,53,43,0.8113207547169812,NA,1,Cluster 1
+Data visualisation,1,29,24,0.8275862068965517,NA,3,Cluster 3
+Decolonisation,1,93,81,0.8709677419354839,NA,2,Cluster 2
+Demarcation criterion,3,47,42,0.8936170212765957,NA,1,Cluster 1
+Direct replication,2,153,110,0.7189542483660131,NA,1,Cluster 1
+Diversity,4,54,46,0.8518518518518519,NA,1,Cluster 1
+Double consciousness,1,52,42,0.8076923076923077,NA,2,Cluster 2
+Double-blind peer review,1,55,50,0.9090909090909091,NA,2,Cluster 2
+Early career researchers (ECRs),1,49,45,0.9183673469387755,NA,4,Cluster 4
+Economic and societal impact,3,35,33,0.9428571428571428,NA,1,Cluster 1
+Embargo Period,2,83,64,0.7710843373493976,NA,4,Cluster 4
+Epistemic uncertainty,3,65,54,0.8307692307692308,NA,3,Cluster 3
+Epistemology,3,46,34,0.7391304347826086,NA,1,Cluster 1
+Equity,3,55,41,0.7454545454545455,NA,1,Cluster 1
+Equivalence Testing,2,71,57,0.8028169014084507,NA,3,Cluster 3
+Error detection,2,110,87,0.7909090909090909,NA,3,Cluster 3
+Evidence Synthesis,2,63,49,0.7777777777777778,NA,1,Cluster 1
+Exploratory data analysis,2,55,40,0.7272727272727273,NA,3,Cluster 3
+External Validity,5,79,68,0.8607594936708861,NA,1,Cluster 1
+FAIR principles,2,33,25,0.7575757575757576,NA,4,Cluster 4
+FORRT,2,63,52,0.8253968253968254,NA,2,Cluster 2
+Face validity,3,51,37,0.7254901960784313,NA,3,Cluster 3
+Feminist psychology,2,50,42,0.84,NA,1,Cluster 1
+First-last-author-emphasis norm (FLAE),1,34,21,0.6176470588235294,NA,4,Cluster 4
+Free Our Knowledge Platform,11,88,75,0.8522727272727273,NA,1,Cluster 1
+GPower,1,32,29,0.90625,NA,3,Cluster 3
+Gaming (the system),2,75,62,0.8266666666666667,NA,1,Cluster 1
+Garden of forking paths,11,173,136,0.7861271676300579,NA,1,Cluster 1
+General Data Protection Regulation (GDPR),1,44,38,0.8636363636363636,NA,4,Cluster 4
+Generalizability,2,21,20,0.9523809523809523,NA,3,Cluster 3
+Gift (or Guest) Authorship,1,54,43,0.7962962962962963,NA,4,Cluster 4
+Git,5,76,65,0.8552631578947368,NA,1,Cluster 1
+Goodhart’s Law,2,65,57,0.8769230769230769,NA,3,Cluster 3
+H-index,2,75,45,0.6,NA,3,Cluster 3
+HARKing,2,45,36,0.8,NA,3,Cluster 3
+Hackathon,2,50,42,0.84,NA,2,Cluster 2
+Hidden Moderators,11,83,76,0.9156626506024096,NA,1,Cluster 1
+Hypothesis,4,96,74,0.7708333333333334,NA,1,Cluster 1
+Ideological bias,2,61,55,0.9016393442622951,NA,1,Cluster 1
+Incentive structure,2,73,69,0.9452054794520548,NA,2,Cluster 2
+Inclusion,9,92,82,0.8913043478260869,NA,1,Cluster 1
+Induction,5,47,39,0.8297872340425532,NA,1,Cluster 1
+Interaction Fallacy,5,69,54,0.782608695652174,NA,1,Cluster 1
+Interlocking,2,55,50,0.9090909090909091,NA,1,Cluster 1
+Internal Validity,5,77,68,0.8831168831168831,NA,1,Cluster 1
+Intersectionality,3,84,71,0.8452380952380952,NA,1,Cluster 1
+JASP,1,38,35,0.9210526315789473,NA,4,Cluster 4
+JISC Open Policy Finder (formerly Sherpa services),1,20,17,0.85,NA,4,Cluster 4
+JSON file,3,70,48,0.6857142857142857,NA,4,Cluster 4
+JabRef,2,29,26,0.896551724137931,NA,4,Cluster 4
+Jamovi,1,28,23,0.8214285714285714,NA,4,Cluster 4
+Journal Impact Factor™,2,40,34,0.85,NA,3,Cluster 3
+Knowledge acquisition,2,35,29,0.8285714285714286,NA,1,Cluster 1
+Likelihood Principle,3,50,41,0.82,NA,1,Cluster 1
+Likelihood function,2,55,37,0.6727272727272727,NA,3,Cluster 3
+Literature Review,2,97,78,0.8041237113402062,NA,2,Cluster 2
+Manel,2,37,34,0.918918918918919,NA,2,Cluster 2
+Many Labs,2,56,49,0.875,NA,2,Cluster 2
+Many authors,2,59,53,0.8983050847457628,NA,2,Cluster 2
+Massive Open Online Courses (MOOCs),2,50,46,0.92,NA,4,Cluster 4
+Massively Open Online Papers (MOOPs),1,14,14,1,NA,4,Cluster 4
+Matthew effect (in science),2,66,49,0.7424242424242424,NA,3,Cluster 3
+Meta-analysis,4,105,76,0.7238095238095238,NA,3,Cluster 3
+Meta-science or Meta-research,2,38,28,0.7368421052631579,NA,2,Cluster 2
+Metadata,3,59,45,0.7627118644067796,NA,4,Cluster 4
+Model (philosophy),1,32,30,0.9375,NA,3,Cluster 3
+Multi-Analyst Studies,1,50,43,0.86,NA,3,Cluster 3
+Multiplicity,7,96,72,0.75,NA,1,Cluster 1
+Multiverse analysis,4,102,65,0.6372549019607843,NA,1,Cluster 1
+Name Ambiguity Problem,11,90,77,0.8555555555555555,NA,1,Cluster 1
+Named entity-based Text Anonymization for Open Science (NETANOS),1,33,33,1,NA,4,Cluster 4
+"Non-Intervention, Reproducible, and Open Systematic Reviews (NIRO-SR)",1,40,31,0.775,NA,2,Cluster 2
+Null Hypothesis Significance Testing (NHST),1,40,37,0.925,NA,3,Cluster 3
+ORCID (Open Researcher and Contributor ID),1,39,30,0.7692307692307693,NA,4,Cluster 4
+Objectivity,3,33,31,0.9393939393939394,NA,1,Cluster 1
+Ontology (Artificial Intelligence),3,26,24,0.9230769230769231,NA,1,Cluster 1
+Open Code,4,68,51,0.75,NA,4,Cluster 4
+Open Data,3,62,48,0.7741935483870968,NA,4,Cluster 4
+Open Educational Resources (OER) Commons,1,32,25,0.78125,NA,4,Cluster 4
+Open Licenses,11,117,95,0.811965811965812,NA,1,Cluster 1
+Open Material,2,57,50,0.8771929824561403,NA,4,Cluster 4
+Open Peer Review,11,94,81,0.8617021276595744,NA,1,Cluster 1
+Open Scholarship,2,47,42,0.8936170212765957,NA,2,Cluster 2
+Open Scholarship Knowledge Base,1,26,19,0.7307692307692307,NA,4,Cluster 4
+Open Science,2,63,49,0.7777777777777778,NA,4,Cluster 4
+Open Science Framework,2,38,35,0.9210526315789473,NA,4,Cluster 4
+Open Source software,4,43,32,0.7441860465116279,NA,4,Cluster 4
+Open access,3,103,76,0.7378640776699029,NA,4,Cluster 4
+Open washing,1,54,44,0.8148148148148148,NA,4,Cluster 4
+OpenNeuro,2,29,27,0.9310344827586207,NA,4,Cluster 4
+Optional Stopping,1,59,46,0.7796610169491526,NA,3,Cluster 3
+Overlay Journal,2,43,40,0.9302325581395349,NA,4,Cluster 4
+P-curve,11,160,114,0.7125,NA,1,Cluster 1
+PARKing,3,38,33,0.868421052631579,NA,1,Cluster 1
+PCI (Peer Community In),1,40,33,0.825,NA,2,Cluster 2
+PCI Registered Reports,1,70,59,0.8428571428571429,NA,2,Cluster 2
+PREPARE Guidelines,11,83,75,0.9036144578313253,NA,1,Cluster 1
+PRO (peer review openness) initiative,1,41,34,0.8292682926829268,NA,4,Cluster 4
+Papermill,1,60,53,0.8833333333333333,NA,4,Cluster 4
+Paradata,2,69,57,0.8260869565217391,NA,3,Cluster 3
+Participatory Research,2,48,44,0.9166666666666666,NA,2,Cluster 2
+Patient and Public Involvement (PPI),1,53,48,0.9056603773584906,NA,2,Cluster 2
+Paywall,3,27,23,0.8518518518518519,NA,4,Cluster 4
+Plan S,10,136,102,0.75,NA,1,Cluster 1
+Positionality,3,52,43,0.8269230769230769,NA,1,Cluster 1
+Positionality Map,1,59,47,0.7966101694915254,NA,2,Cluster 2
+Post Hoc,2,47,37,0.7872340425531915,NA,3,Cluster 3
+Post Publication Peer Review,3,38,33,0.868421052631579,NA,1,Cluster 1
+Posterior distribution,2,33,29,0.8787878787878788,NA,3,Cluster 3
+Predatory Publishing,2,72,63,0.875,NA,4,Cluster 4
+Preprint,3,75,62,0.8266666666666667,NA,4,Cluster 4
+Preregistration,5,101,81,0.801980198019802,NA,1,Cluster 1
+Preregistration Pledge,1,31,30,0.967741935483871,NA,2,Cluster 2
+Prior distribution,2,54,50,0.9259259259259259,NA,3,Cluster 3
+Pseudonymisation,1,68,58,0.8529411764705882,NA,4,Cluster 4
+Pseudoreplication,2,72,59,0.8194444444444444,NA,3,Cluster 3
+Psychometric meta-analysis,1,41,33,0.8048780487804879,NA,3,Cluster 3
+PubPeer,4,21,19,0.9047619047619048,NA,1,Cluster 1
+Public Trust in Science,9,194,154,0.7938144329896907,NA,1,Cluster 1
+Publication bias (File Drawer Problem),2,78,66,0.8461538461538461,NA,3,Cluster 3
+Publish or Perish,5,54,45,0.8333333333333334,NA,1,Cluster 1
+Python,4,85,73,0.8588235294117647,NA,1,Cluster 1
+Qualitative research,2,45,39,0.8666666666666667,NA,2,Cluster 2
+Quantitative research,2,27,23,0.8518518518518519,NA,3,Cluster 3
+Questionable Measurement Practices (QMP),1,32,30,0.9375,NA,3,Cluster 3
+Questionable Research Practices or Questionable Reporting Practices (QRPs),1,25,24,0.96,NA,3,Cluster 3
+R,1,51,44,0.8627450980392157,NA,4,Cluster 4
+RIOT Science Club,4,49,45,0.9183673469387755,NA,1,Cluster 1
+Red Teams,3,72,57,0.7916666666666666,NA,2,Cluster 2
+Reflexivity,2,56,40,0.7142857142857143,NA,1,Cluster 1
+Registered Report,4,99,70,0.7070707070707071,NA,4,Cluster 4
+Registry of Research Data Repositories,11,100,87,0.87,NA,1,Cluster 1
+Reliability,4,61,51,0.8360655737704918,NA,1,Cluster 1
+Repeatability,2,32,32,1,NA,3,Cluster 3
+RepliCATs project,1,29,26,0.896551724137931,NA,2,Cluster 2
+Replicability,2,56,53,0.9464285714285714,NA,3,Cluster 3
+Replication Markets,11,95,82,0.8631578947368421,NA,1,Cluster 1
+Reporting Guideline,1,43,40,0.9302325581395349,NA,2,Cluster 2
+Repository,2,62,48,0.7741935483870968,NA,4,Cluster 4
+ReproducibiliTea,1,35,33,0.9428571428571428,NA,2,Cluster 2
+Reproducibility,2,48,41,0.8541666666666666,NA,3,Cluster 3
+Reproducibility Network,2,84,73,0.8690476190476191,NA,2,Cluster 2
+Reproducibility crisis (aka Replicability or replication crisis),1,46,43,0.9347826086956522,NA,2,Cluster 2
+Research Contribution Metric (*p*),8,68,58,0.8529411764705882,NA,1,Cluster 1
+Research Cycle,2,46,42,0.9130434782608695,NA,1,Cluster 1
+Research Data Management,2,42,33,0.7857142857142857,NA,1,Cluster 1
+Research Protocol,2,97,80,0.8247422680412371,NA,2,Cluster 2
+Research integrity,2,154,104,0.6753246753246753,NA,2,Cluster 2
+Research workflow,11,104,94,0.9038461538461539,NA,1,Cluster 1
+Researcher degrees of freedom,1,55,50,0.9090909090909091,NA,3,Cluster 3
+Responsible Research and Innovation,2,52,48,0.9230769230769231,NA,2,Cluster 2
+Reverse p-hacking,4,39,39,1,NA,1,Cluster 1
+Robustness (analyses),8,51,44,0.8627450980392157,NA,1,Cluster 1
+STRANGE,2,44,39,0.8863636363636364,NA,1,Cluster 1
+Salami slicing,3,79,67,0.8481012658227848,NA,1,Cluster 1
+Scooping,3,46,42,0.9130434782608695,NA,1,Cluster 1
+Semantometrics,1,24,24,1,NA,3,Cluster 3
+Sensitive research,2,53,43,0.8113207547169812,NA,1,Cluster 1
+Sequence-determines-credit approach (SDC),1,22,16,0.7272727272727273,NA,4,Cluster 4
+Single-blind peer review,9,94,66,0.7021276595744681,NA,1,Cluster 1
+Slow science,2,64,58,0.90625,NA,4,Cluster 4
+Social class,2,135,93,0.6888888888888889,NA,3,Cluster 3
+Social integration,3,103,84,0.8155339805825242,NA,1,Cluster 1
+"Society for Open, Reliable, and Transparent Ecology and Evolutionary biology (SORTEE)",1,36,29,0.8055555555555556,NA,2,Cluster 2
+Society for the Improvement of Psychological Science (SIPS),1,42,36,0.8571428571428571,NA,2,Cluster 2
+Specification Curve Analysis,6,93,83,0.8924731182795699,NA,1,Cluster 1
+Statistical Assumptions,3,56,53,0.9464285714285714,NA,3,Cluster 3
+Statistical power,2,80,53,0.6625,NA,3,Cluster 3
+Statistical significance,2,94,67,0.7127659574468085,NA,3,Cluster 3
+Statistical validity,2,45,41,0.9111111111111111,NA,3,Cluster 3
+StudySwap,1,33,28,0.8484848484848485,NA,4,Cluster 4
+Systematic Review,2,85,67,0.788235294117647,NA,2,Cluster 2
+TRUST Principles,2,33,30,0.9090909090909091,NA,1,Cluster 1
+Tenzing,1,64,52,0.8125,NA,4,Cluster 4
+The Troubling Trio,6,29,28,0.9655172413793104,NA,1,Cluster 1
+Theory,9,127,104,0.8188976377952756,NA,1,Cluster 1
+Theory building,2,41,34,0.8292682926829268,NA,1,Cluster 1
+Transparency,7,78,67,0.8589743589743589,NA,1,Cluster 1
+Transparency Checklist,1,61,48,0.7868852459016393,NA,2,Cluster 2
+Triple-blind peer review,1,26,24,0.9230769230769231,NA,2,Cluster 2
+Type I error,2,40,26,0.65,NA,3,Cluster 3
+Type II error,2,49,39,0.7959183673469388,NA,3,Cluster 3
+Type M error,2,34,24,0.7058823529411765,NA,3,Cluster 3
+Type S error,11,90,74,0.8222222222222222,NA,1,Cluster 1
+Under-representation,1,25,23,0.92,NA,2,Cluster 2
+Universal design for learning (UDL),1,49,46,0.9387755102040817,NA,2,Cluster 2
+Validity,5,83,63,0.7590361445783133,NA,1,Cluster 1
+Version control,2,75,59,0.7866666666666666,NA,4,Cluster 4
+Webometrics,2,41,36,0.8780487804878049,NA,3,Cluster 3
+Z-Curve,2,67,53,0.7910447761194029,NA,3,Cluster 3
+Zenodo,1,34,31,0.9117647058823529,NA,4,Cluster 4
+i10-index,1,11,11,1,NA,3,Cluster 3
+p*-hacking,1,35,31,0.8857142857142857,NA,3,Cluster 3
+p*-value,1,67,50,0.746268656716418,NA,3,Cluster 3
