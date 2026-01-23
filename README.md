@@ -52,7 +52,7 @@ The FORRT Edition of Re-SearchTerms is organised across the following repositori
 
 - **Shiny app (this repository)**  
    https://msleungyi.shinyapps.io/re-searchterms-forrt/
-  An interactive Shiny application for exploring definitions, co-occurrence
+   An interactive Shiny application for exploring definitions, co-occurrence
   networks, similarity structures, and linguistic properties.
 
 - **Documentation repository (this repository)**  
@@ -108,6 +108,16 @@ additional contributions are transparently documented through GitHub’s version
 history.
 
 ---
+
+## License
+
+Data and scripts are released under a **Creative Commons Attribution 4.0 (CC BY 4.0)** license unless otherwise stated.
+
+---
+
+*Last updated: 23rd of January, 2026*
+
+
 
 ## Citation
 
