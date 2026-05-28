@@ -1,0 +1,45 @@
+name: Deploy Shinylive App to GitHub Pages
+
+# Trigger: Runs when you push to the main branch
+on:
+  push:
+    branches:
+      - main
+  # Also allows manual trigger from Actions tab
+  workflow_dispatch:
+
+# Required permissions for GitHub Pages deployment
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Ensures only one deployment runs at a time
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  # Job: Deploy the pre-built site folder
+  deploy:
+    runs-on: ubuntu-latest
+    
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    
+    steps:
+      # Step 1: Download your repository code (including the site folder)
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      # Step 2: Upload the existing 'site' folder as an artifact
+      - name: Upload site folder
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: 'site'
+      
+      # Step 3: Deploy to GitHub Pages
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
